@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-11-27T21:36:16.128690+00:00",
+  "generatedAt": "2026-12-02T10:53:42.106262+00:00",
   "projects": [
     {
       "id": "NeonPlayer-Android",
@@ -22,76 +22,76 @@
       "url": "https://github.com/jeronimo701/NeonPlayer-Android",
       "latestUrl": "https://github.com/jeronimo701/NeonPlayer-Android/releases/latest",
       "latest": {
-        "tag": "v0.3.8",
-        "name": "NeonPlayer-Android 0.3.8",
-        "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/tag/v0.3.8",
-        "date": "2026-11-27T16:43:34Z",
+        "tag": "v0.7.6",
+        "name": "Neon Player · Android 0.7.6",
+        "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/tag/v0.7.6",
+        "date": "2026-12-02T10:49:06Z",
         "assets": [
           {
             "name": "CHANGELOG.md",
-            "size": 13591,
-            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.3.8/CHANGELOG.md"
+            "size": 15126,
+            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.7.6/CHANGELOG.md"
           },
           {
             "name": "LICENSE",
             "size": 35149,
-            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.3.8/LICENSE"
+            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.7.6/LICENSE"
           },
           {
             "name": "NATIVE-SOURCES.json",
             "size": 6819,
-            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.3.8/NATIVE-SOURCES.json"
+            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.7.6/NATIVE-SOURCES.json"
           },
           {
-            "name": "Neon-Player-0.3.8-arm64-v8a.apk",
-            "size": 58794499,
-            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.3.8/Neon-Player-0.3.8-arm64-v8a.apk"
+            "name": "Neon-Player-0.7.6-arm64-v8a.apk",
+            "size": 58828989,
+            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.7.6/Neon-Player-0.7.6-arm64-v8a.apk"
           },
           {
-            "name": "Neon-Player-0.3.8-armeabi-v7a.apk",
-            "size": 56642881,
-            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.3.8/Neon-Player-0.3.8-armeabi-v7a.apk"
+            "name": "Neon-Player-0.7.6-armeabi-v7a.apk",
+            "size": 56677375,
+            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.7.6/Neon-Player-0.7.6-armeabi-v7a.apk"
           },
           {
-            "name": "Neon-Player-0.3.8-dependency-sources.tar",
+            "name": "Neon-Player-0.7.6-dependency-sources.tar",
             "size": 301434880,
-            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.3.8/Neon-Player-0.3.8-dependency-sources.tar"
+            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.7.6/Neon-Player-0.7.6-dependency-sources.tar"
           },
           {
-            "name": "Neon-Player-0.3.8-x86_64.apk",
-            "size": 60646800,
-            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.3.8/Neon-Player-0.3.8-x86_64.apk"
+            "name": "Neon-Player-0.7.6-x86_64.apk",
+            "size": 60681290,
+            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.7.6/Neon-Player-0.7.6-x86_64.apk"
           },
           {
             "name": "PUBLICATION-VALIDATION.md",
-            "size": 1597,
-            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.3.8/PUBLICATION-VALIDATION.md"
+            "size": 1681,
+            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.7.6/PUBLICATION-VALIDATION.md"
           },
           {
             "name": "README.md",
-            "size": 6493,
-            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.3.8/README.md"
+            "size": 7532,
+            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.7.6/README.md"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 981,
-            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.3.8/SHA256SUMS.txt"
+            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.7.6/SHA256SUMS.txt"
           },
           {
             "name": "SOURCE-NOTES.md",
             "size": 2171,
-            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.3.8/SOURCE-NOTES.md"
+            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.7.6/SOURCE-NOTES.md"
           },
           {
             "name": "THIRD-PARTY.md",
             "size": 7359,
-            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.3.8/THIRD-PARTY.md"
+            "url": "https://github.com/jeronimo701/NeonPlayer-Android/releases/download/v0.7.6/THIRD-PARTY.md"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-11-27T16:43:34Z"
+      "updated": "2026-12-02T10:49:06Z"
     },
     {
       "id": "mpv-neon",
@@ -1136,76 +1136,76 @@
       "url": "https://github.com/jeronimo701/NeonTorr",
       "latestUrl": "https://github.com/jeronimo701/NeonTorr/releases/latest",
       "latest": {
-        "tag": "v0.7.4",
-        "name": "NeonTorr 0.7.4",
-        "url": "https://github.com/jeronimo701/NeonTorr/releases/tag/v0.7.4",
-        "date": "2026-11-27T21:30:59Z",
+        "tag": "v0.7.6",
+        "name": "NeonTorr 0.7.6",
+        "url": "https://github.com/jeronimo701/NeonTorr/releases/tag/v0.7.6",
+        "date": "2026-12-02T10:52:20Z",
         "assets": [
           {
             "name": "CHANGELOG.md",
-            "size": 3322,
-            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.4/CHANGELOG.md"
+            "size": 4691,
+            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.6/CHANGELOG.md"
           },
           {
             "name": "LICENSE",
             "size": 35147,
-            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.4/LICENSE"
+            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.6/LICENSE"
           },
           {
             "name": "NATIVE-SOURCES.json",
             "size": 6650,
-            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.4/NATIVE-SOURCES.json"
+            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.6/NATIVE-SOURCES.json"
           },
           {
-            "name": "NeonTorr-0.7.4-arm64-v8a.apk",
-            "size": 85106376,
-            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.4/NeonTorr-0.7.4-arm64-v8a.apk"
+            "name": "NeonTorr-0.7.6-arm64-v8a.apk",
+            "size": 85117748,
+            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.6/NeonTorr-0.7.6-arm64-v8a.apk"
           },
           {
-            "name": "NeonTorr-0.7.4-armeabi-v7a.apk",
-            "size": 83724480,
-            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.4/NeonTorr-0.7.4-armeabi-v7a.apk"
+            "name": "NeonTorr-0.7.6-armeabi-v7a.apk",
+            "size": 83735852,
+            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.6/NeonTorr-0.7.6-armeabi-v7a.apk"
           },
           {
-            "name": "NeonTorr-0.7.4-dependency-sources.tar",
+            "name": "NeonTorr-0.7.6-dependency-sources.tar",
             "size": 301434880,
-            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.4/NeonTorr-0.7.4-dependency-sources.tar"
+            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.6/NeonTorr-0.7.6-dependency-sources.tar"
           },
           {
-            "name": "NeonTorr-0.7.4-x86_64.apk",
-            "size": 88181858,
-            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.4/NeonTorr-0.7.4-x86_64.apk"
+            "name": "NeonTorr-0.7.6-x86_64.apk",
+            "size": 88193230,
+            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.6/NeonTorr-0.7.6-x86_64.apk"
           },
           {
             "name": "PUBLICATION-VALIDATION.md",
-            "size": 1426,
-            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.4/PUBLICATION-VALIDATION.md"
+            "size": 1681,
+            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.6/PUBLICATION-VALIDATION.md"
           },
           {
             "name": "README.md",
-            "size": 6340,
-            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.4/README.md"
+            "size": 7296,
+            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.6/README.md"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 969,
-            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.4/SHA256SUMS.txt"
+            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.6/SHA256SUMS.txt"
           },
           {
             "name": "SOURCE-NOTES.md",
             "size": 2738,
-            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.4/SOURCE-NOTES.md"
+            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.6/SOURCE-NOTES.md"
           },
           {
             "name": "THIRD-PARTY.md",
             "size": 7718,
-            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.4/THIRD-PARTY.md"
+            "url": "https://github.com/jeronimo701/NeonTorr/releases/download/v0.7.6/THIRD-PARTY.md"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-11-27T21:30:59Z"
+      "updated": "2026-12-02T10:52:20Z"
     },
     {
       "id": "JacRed-Android",
@@ -1298,56 +1298,56 @@
       "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher",
       "latestUrl": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/latest",
       "latest": {
-        "tag": "v0.6.8",
-        "name": "Adaptive-TV-Launcher 0.6.8",
-        "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/tag/v0.6.8",
-        "date": "2026-11-27T16:55:49Z",
+        "tag": "v0.6.9",
+        "name": "Adaptive TV Launcher 0.6.9",
+        "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/tag/v0.6.9",
+        "date": "2026-12-02T10:46:12Z",
         "assets": [
           {
-            "name": "Adaptive-TV-Launcher-0.6.8-debug.apk",
-            "size": 1880850,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.8/Adaptive-TV-Launcher-0.6.8-debug.apk"
+            "name": "Adaptive-TV-Launcher-0.6.9-debug.apk",
+            "size": 1881594,
+            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/Adaptive-TV-Launcher-0.6.9-debug.apk"
           },
           {
             "name": "CHANGELOG.md",
-            "size": 1863,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.8/CHANGELOG.md"
+            "size": 2555,
+            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/CHANGELOG.md"
           },
           {
             "name": "LICENSE-SCOPE.md",
             "size": 333,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.8/LICENSE-SCOPE.md"
+            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/LICENSE-SCOPE.md"
           },
           {
             "name": "LICENSE.txt",
             "size": 10106,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.8/LICENSE.txt"
+            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/LICENSE.txt"
           },
           {
             "name": "PUBLICATION-VALIDATION.md",
-            "size": 739,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.8/PUBLICATION-VALIDATION.md"
+            "size": 1003,
+            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/PUBLICATION-VALIDATION.md"
           },
           {
             "name": "README.md",
-            "size": 4939,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.8/README.md"
+            "size": 4890,
+            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/README.md"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 599,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.8/SHA256SUMS.txt"
+            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/SHA256SUMS.txt"
           },
           {
             "name": "THIRD-PARTY.md",
             "size": 762,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.8/THIRD-PARTY.md"
+            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/THIRD-PARTY.md"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-11-27T16:55:49Z"
+      "updated": "2026-12-02T10:46:12Z"
     },
     {
       "id": "SpeechBlocker",
@@ -1510,6 +1510,82 @@
       "preview": null,
       "channels": [],
       "updated": "2026-11-27T21:10:53Z"
+    },
+    {
+      "id": "Ugol",
+      "title": "Угол",
+      "description": "Угол: сцены для кошек на Android-проекторе, калибровка стен и пола, профили и пульт со смартфона.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "category": "Проекторы и сцены",
+      "icon": "layers",
+      "color": "green",
+      "order": 25,
+      "note": "Android-проектор · калибровка стен и пола · веб-пульт",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/Ugol",
+      "latestUrl": "https://github.com/jeronimo701/Ugol/releases/latest",
+      "latest": {
+        "tag": "v0.5.4",
+        "name": "Угол 0.5.4",
+        "url": "https://github.com/jeronimo701/Ugol/releases/tag/v0.5.4",
+        "date": "2026-12-02T10:45:25Z",
+        "assets": [
+          {
+            "name": "CHANGELOG.md",
+            "size": 1308,
+            "url": "https://github.com/jeronimo701/Ugol/releases/download/v0.5.4/CHANGELOG.md"
+          },
+          {
+            "name": "LICENSE-SCOPE.md",
+            "size": 336,
+            "url": "https://github.com/jeronimo701/Ugol/releases/download/v0.5.4/LICENSE-SCOPE.md"
+          },
+          {
+            "name": "LICENSE.txt",
+            "size": 10218,
+            "url": "https://github.com/jeronimo701/Ugol/releases/download/v0.5.4/LICENSE.txt"
+          },
+          {
+            "name": "PUBLICATION-VALIDATION.md",
+            "size": 1128,
+            "url": "https://github.com/jeronimo701/Ugol/releases/download/v0.5.4/PUBLICATION-VALIDATION.md"
+          },
+          {
+            "name": "README.md",
+            "size": 5827,
+            "url": "https://github.com/jeronimo701/Ugol/releases/download/v0.5.4/README.md"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 671,
+            "url": "https://github.com/jeronimo701/Ugol/releases/download/v0.5.4/SHA256SUMS.txt"
+          },
+          {
+            "name": "THIRD-PARTY.md",
+            "size": 714,
+            "url": "https://github.com/jeronimo701/Ugol/releases/download/v0.5.4/THIRD-PARTY.md"
+          },
+          {
+            "name": "Ugol-0.5.4-android.apk",
+            "size": 7632143,
+            "url": "https://github.com/jeronimo701/Ugol/releases/download/v0.5.4/Ugol-0.5.4-android.apk"
+          },
+          {
+            "name": "Ugol-0.5.4-web.zip",
+            "size": 4737753,
+            "url": "https://github.com/jeronimo701/Ugol/releases/download/v0.5.4/Ugol-0.5.4-web.zip"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-02T10:45:25Z"
     }
   ]
 }

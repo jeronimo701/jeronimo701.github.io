@@ -250,5 +250,16 @@
     "category": "Утилиты Android",
     "order": 24,
     "note": "JSON-каталоги · выбор и фоновая загрузка APK"
+  },
+  "Ugol": {
+    "title": "Угол",
+    "platforms": [
+      "android"
+    ],
+    "icon": "layers",
+    "color": "green",
+    "category": "Проекторы и сцены",
+    "order": 25,
+    "note": "Android-проектор · калибровка стен и пола · веб-пульт"
   }
 }
