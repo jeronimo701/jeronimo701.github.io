@@ -262,15 +262,15 @@
     "order": 25,
     "note": "Android-проектор · калибровка стен и пола · веб-пульт"
   },
-  "FireLamp-Portable-ESP8266": {
+  "FireLamp-Portable": {
     "title": "FireLamp Portable",
     "platforms": [
       "windows"
     ],
     "icon": "grid",
     "color": "orange",
-    "category": "Лампы и ESP8266",
+    "category": "Лампы и ESP8266 / ESP32",
     "order": 26,
-    "note": "С нуля: базовый ZIP + патч меню. Обновление — около 20 КБ."
+    "note": "ESP8266 3.2.0 · S2 Mini 3.8.1 / 4.2. Выбор комплекта — на главной странице репозитория."
   }
 }

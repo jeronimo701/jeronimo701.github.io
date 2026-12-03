@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-02T15:59:49.156182+00:00",
+  "generatedAt": "2026-12-03T06:42:29.960699+00:00",
   "projects": [
     {
       "id": "NeonPlayer-Android",
@@ -1588,49 +1588,49 @@
       "updated": "2026-12-02T10:45:25Z"
     },
     {
-      "id": "FireLamp-Portable-ESP8266",
+      "id": "FireLamp-Portable",
       "title": "FireLamp Portable",
-      "description": "FireLamp для ESP8266: переносимая сборка Windows x64 без установки, меню RU/EN и небольшие патчи без повторной загрузки инструментов.",
+      "description": "FireLamp Portable: ESP8266 3.2.0 и Wemos S2 Mini 3.8.1 / 4.2. Полные комплекты Windows x64, отдельные ветки, удобные билдеры.",
       "platforms": [
         "windows"
       ],
       "collections": [
         "windows"
       ],
-      "category": "Лампы и ESP8266",
+      "category": "Лампы и ESP8266 / ESP32",
       "icon": "grid",
       "color": "orange",
       "order": 26,
-      "note": "С нуля: базовый ZIP + патч меню. Обновление — около 20 КБ.",
+      "note": "ESP8266 3.2.0 · S2 Mini 3.8.1 / 4.2. Выбор комплекта — на главной странице репозитория.",
       "fork": true,
       "archived": false,
-      "url": "https://github.com/jeronimo701/FireLamp-Portable-ESP8266",
-      "latestUrl": "https://github.com/jeronimo701/FireLamp-Portable-ESP8266/releases/latest",
+      "url": "https://github.com/jeronimo701/FireLamp-Portable",
+      "latestUrl": "https://github.com/jeronimo701/FireLamp-Portable/releases/latest",
       "latest": {
         "tag": "v3.2.0-portable.2",
         "name": "FireLamp Portable 2 — меню RU/EN, небольшой патч",
-        "url": "https://github.com/jeronimo701/FireLamp-Portable-ESP8266/releases/tag/v3.2.0-portable.2",
+        "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/v3.2.0-portable.2",
         "date": "2026-12-02T15:59:07Z",
         "assets": [
           {
             "name": "FireLamp_Builder_Menu_source-update.zip",
             "size": 20018,
-            "url": "https://github.com/jeronimo701/FireLamp-Portable-ESP8266/releases/download/v3.2.0-portable.2/FireLamp_Builder_Menu_source-update.zip"
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-portable.2/FireLamp_Builder_Menu_source-update.zip"
           },
           {
             "name": "FireLamp_Builder_Menu_update.zip",
             "size": 19931,
-            "url": "https://github.com/jeronimo701/FireLamp-Portable-ESP8266/releases/download/v3.2.0-portable.2/FireLamp_Builder_Menu_update.zip"
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-portable.2/FireLamp_Builder_Menu_update.zip"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 207,
-            "url": "https://github.com/jeronimo701/FireLamp-Portable-ESP8266/releases/download/v3.2.0-portable.2/SHA256SUMS.txt"
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-portable.2/SHA256SUMS.txt"
           },
           {
             "name": "verification-report.json",
             "size": 1736,
-            "url": "https://github.com/jeronimo701/FireLamp-Portable-ESP8266/releases/download/v3.2.0-portable.2/verification-report.json"
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-portable.2/verification-report.json"
           }
         ]
       },
