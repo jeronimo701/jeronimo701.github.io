@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-04T11:29:25.092140+00:00",
+  "generatedAt": "2026-12-04T12:19:16.474673+00:00",
   "projects": [
     {
       "id": "NeonPlayer-Android",
@@ -1709,41 +1709,41 @@
       "url": "https://github.com/jeronimo701/ShadeRoutes",
       "latestUrl": "https://github.com/jeronimo701/ShadeRoutes/releases/latest",
       "latest": {
-        "tag": "v1.0.0",
-        "name": "ShadeRoutes 1.0.0",
-        "url": "https://github.com/jeronimo701/ShadeRoutes/releases/tag/v1.0.0",
-        "date": "2026-12-04T11:27:50Z",
+        "tag": "v1.0.2",
+        "name": "ShadeRoutes 1.0.2 — загрузка участка прямо с карты",
+        "url": "https://github.com/jeronimo701/ShadeRoutes/releases/tag/v1.0.2",
+        "date": "2026-12-04T12:18:27Z",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
             "size": 277,
-            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/SHA256SUMS.txt"
+            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.2/SHA256SUMS.txt"
           },
           {
-            "name": "ShadeRoutes-1.0.0-GL.apk",
+            "name": "ShadeRoutes-1.0.2-GL.apk",
             "size": 7808064,
-            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/ShadeRoutes-1.0.0-GL.apk"
+            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.2/ShadeRoutes-1.0.2-GL.apk"
           },
           {
-            "name": "ShadeRoutes-1.0.0-source.zip",
-            "size": 5870808,
-            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/ShadeRoutes-1.0.0-source.zip"
+            "name": "ShadeRoutes-1.0.2-source.zip",
+            "size": 5930374,
+            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.2/ShadeRoutes-1.0.2-source.zip"
           },
           {
-            "name": "ShadeRoutes-1.0.0.apk",
+            "name": "ShadeRoutes-1.0.2.apk",
             "size": 7496209,
-            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/ShadeRoutes-1.0.0.apk"
+            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.2/ShadeRoutes-1.0.2.apk"
           },
           {
             "name": "VALIDATION.json",
-            "size": 1302,
-            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/VALIDATION.json"
+            "size": 1480,
+            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.2/VALIDATION.json"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-04T11:27:50Z"
+      "updated": "2026-12-04T12:18:27Z"
     },
     {
       "id": "EvaFiles",
