@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-03T06:42:29.960699+00:00",
+  "generatedAt": "2026-12-04T11:29:25.092140+00:00",
   "projects": [
     {
       "id": "NeonPlayer-Android",
@@ -1637,6 +1637,215 @@
       "preview": null,
       "channels": [],
       "updated": "2026-12-02T15:59:07Z"
+    },
+    {
+      "id": "GitShelf",
+      "title": "GitShelf",
+      "description": "GitShelf — переносимая библиотека релизов GitHub для Windows: поиск, несколько версий и архитектур, описания и файлы без сети.",
+      "platforms": [
+        "windows"
+      ],
+      "collections": [
+        "windows"
+      ],
+      "category": "Утилиты Windows",
+      "icon": "folder",
+      "color": "green",
+      "order": 27,
+      "note": "Web 0.3.0 и Classic 0.2.0 · переносимая библиотека релизов GitHub",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/GitShelf",
+      "latestUrl": "https://github.com/jeronimo701/GitShelf/releases/latest",
+      "latest": {
+        "tag": "web-v0.3.0",
+        "name": "GitShelf Web 0.3.0 — новый интерфейс, чистая библиотека",
+        "url": "https://github.com/jeronimo701/GitShelf/releases/tag/web-v0.3.0",
+        "date": "2026-12-04T09:46:23Z",
+        "assets": [
+          {
+            "name": "GitShelf-Web-0.3.0-source.zip",
+            "size": 2399448,
+            "url": "https://github.com/jeronimo701/GitShelf/releases/download/web-v0.3.0/GitShelf-Web-0.3.0-source.zip"
+          },
+          {
+            "name": "GitShelf-Web-0.3.0-win-x64.zip",
+            "size": 194433584,
+            "url": "https://github.com/jeronimo701/GitShelf/releases/download/web-v0.3.0/GitShelf-Web-0.3.0-win-x64.zip"
+          },
+          {
+            "name": "SHA256SUMS-WEB.txt",
+            "size": 195,
+            "url": "https://github.com/jeronimo701/GitShelf/releases/download/web-v0.3.0/SHA256SUMS-WEB.txt"
+          },
+          {
+            "name": "VALIDATION-WEB.json",
+            "size": 949,
+            "url": "https://github.com/jeronimo701/GitShelf/releases/download/web-v0.3.0/VALIDATION-WEB.json"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-04T09:46:23Z"
+    },
+    {
+      "id": "ShadeRoutes",
+      "title": "ShadeRoutes · Маршруты по тени",
+      "description": "Карты и маршруты по расчётной тени для Android: офлайн-поиск, сохранённые участки, рельеф, Canvas и MapLibre GL.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "category": "Карты и навигация",
+      "icon": "layers",
+      "color": "green",
+      "order": 28,
+      "note": "Canvas и MapLibre GL · офлайн-поиск и расчётная тень · Android 8+",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/ShadeRoutes",
+      "latestUrl": "https://github.com/jeronimo701/ShadeRoutes/releases/latest",
+      "latest": {
+        "tag": "v1.0.0",
+        "name": "ShadeRoutes 1.0.0",
+        "url": "https://github.com/jeronimo701/ShadeRoutes/releases/tag/v1.0.0",
+        "date": "2026-12-04T11:27:50Z",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 277,
+            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/SHA256SUMS.txt"
+          },
+          {
+            "name": "ShadeRoutes-1.0.0-GL.apk",
+            "size": 7808064,
+            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/ShadeRoutes-1.0.0-GL.apk"
+          },
+          {
+            "name": "ShadeRoutes-1.0.0-source.zip",
+            "size": 5870808,
+            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/ShadeRoutes-1.0.0-source.zip"
+          },
+          {
+            "name": "ShadeRoutes-1.0.0.apk",
+            "size": 7496209,
+            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/ShadeRoutes-1.0.0.apk"
+          },
+          {
+            "name": "VALIDATION.json",
+            "size": 1302,
+            "url": "https://github.com/jeronimo701/ShadeRoutes/releases/download/v1.0.0/VALIDATION.json"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-04T11:27:50Z"
+    },
+    {
+      "id": "EvaFiles",
+      "title": "EvaFiles",
+      "description": "Двухпанельный файловый менеджер Android: локальные папки, SMB, SFTP, FTP/FTPS, архивы и адаптация к складному экрану.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "category": "Файлы и документы",
+      "icon": "folder",
+      "color": "purple",
+      "order": 29,
+      "note": "Две панели · SMB/SFTP/FTP · складной экран · Android 8+",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/EvaFiles",
+      "latestUrl": "https://github.com/jeronimo701/EvaFiles/releases/latest",
+      "latest": {
+        "tag": "v1.1.6",
+        "name": "EvaFiles 1.1.6",
+        "url": "https://github.com/jeronimo701/EvaFiles/releases/tag/v1.1.6",
+        "date": "2026-12-04T11:28:09Z",
+        "assets": [
+          {
+            "name": "EvaFiles-1.1.6-source.zip",
+            "size": 3155298,
+            "url": "https://github.com/jeronimo701/EvaFiles/releases/download/v1.1.6/EvaFiles-1.1.6-source.zip"
+          },
+          {
+            "name": "EvaFiles-1.1.6.apk",
+            "size": 14906407,
+            "url": "https://github.com/jeronimo701/EvaFiles/releases/download/v1.1.6/EvaFiles-1.1.6.apk"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 179,
+            "url": "https://github.com/jeronimo701/EvaFiles/releases/download/v1.1.6/SHA256SUMS.txt"
+          },
+          {
+            "name": "VALIDATION.json",
+            "size": 848,
+            "url": "https://github.com/jeronimo701/EvaFiles/releases/download/v1.1.6/VALIDATION.json"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-04T11:28:09Z"
+    },
+    {
+      "id": "EvaDocs",
+      "title": "EvaDocs",
+      "description": "Офлайн-просмотрщик Android: PDF, DOCX, XLSX, текст и изображения; масштабирование, история документов и складной экран.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "category": "Файлы и документы",
+      "icon": "document",
+      "color": "purple",
+      "order": 30,
+      "note": "PDF, DOCX, XLSX, текст и картинки · офлайн · Android 8+",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/EvaDocs",
+      "latestUrl": "https://github.com/jeronimo701/EvaDocs/releases/latest",
+      "latest": {
+        "tag": "v1.1.0",
+        "name": "EvaDocs 1.1.0",
+        "url": "https://github.com/jeronimo701/EvaDocs/releases/tag/v1.1.0",
+        "date": "2026-12-04T11:28:27Z",
+        "assets": [
+          {
+            "name": "EvaDocs-1.1.0-source.zip",
+            "size": 3131285,
+            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.0/EvaDocs-1.1.0-source.zip"
+          },
+          {
+            "name": "EvaDocs-1.1.0.apk",
+            "size": 4294389,
+            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.0/EvaDocs-1.1.0.apk"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 177,
+            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.0/SHA256SUMS.txt"
+          },
+          {
+            "name": "VALIDATION.json",
+            "size": 844,
+            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.0/VALIDATION.json"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-04T11:28:27Z"
     }
   ]
 }

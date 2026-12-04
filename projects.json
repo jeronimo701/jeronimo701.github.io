@@ -272,5 +272,49 @@
     "category": "Лампы и ESP8266 / ESP32",
     "order": 26,
     "note": "ESP8266 3.2.0 · S2 Mini 3.8.1 / 4.2. Выбор комплекта — на главной странице репозитория."
+  },
+  "GitShelf": {
+    "title": "GitShelf",
+    "platforms": [
+      "windows"
+    ],
+    "icon": "folder",
+    "color": "green",
+    "category": "Утилиты Windows",
+    "order": 27,
+    "note": "Web 0.3.0 и Classic 0.2.0 · переносимая библиотека релизов GitHub"
+  },
+  "ShadeRoutes": {
+    "title": "ShadeRoutes · Маршруты по тени",
+    "platforms": [
+      "android"
+    ],
+    "icon": "layers",
+    "color": "green",
+    "category": "Карты и навигация",
+    "order": 28,
+    "note": "Canvas и MapLibre GL · офлайн-поиск и расчётная тень · Android 8+"
+  },
+  "EvaFiles": {
+    "title": "EvaFiles",
+    "platforms": [
+      "android"
+    ],
+    "icon": "folder",
+    "color": "purple",
+    "category": "Файлы и документы",
+    "order": 29,
+    "note": "Две панели · SMB/SFTP/FTP · складной экран · Android 8+"
+  },
+  "EvaDocs": {
+    "title": "EvaDocs",
+    "platforms": [
+      "android"
+    ],
+    "icon": "document",
+    "color": "purple",
+    "category": "Файлы и документы",
+    "order": 30,
+    "note": "PDF, DOCX, XLSX, текст и картинки · офлайн · Android 8+"
   }
 }
