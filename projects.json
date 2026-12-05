@@ -316,5 +316,27 @@
     "category": "Файлы и документы",
     "order": 30,
     "note": "PDF, DOCX, XLSX, текст и картинки · офлайн · Android 8+"
+  },
+  "EvaShadow": {
+    "title": "Тень Евы",
+    "platforms": [
+      "android"
+    ],
+    "icon": "wave",
+    "color": "purple",
+    "category": "Голос и заметки",
+    "order": 31,
+    "note": "Android 13+ · команды и офлайн-диктовка · модель загружается отдельно"
+  },
+  "MemoryOfShadow": {
+    "title": "Память Тени",
+    "platforms": [
+      "android"
+    ],
+    "icon": "document",
+    "color": "purple",
+    "category": "Голос и заметки",
+    "order": 32,
+    "note": "Android 12+ · запись и воспроизведение самостоятельно · для расшифровки нужны Тень Евы и модель"
   }
 }
