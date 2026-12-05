@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-05T05:40:47.744552+00:00",
+  "generatedAt": "2026-12-05T09:17:52.472620+00:00",
   "projects": [
     {
       "id": "NeonPlayer-Android",
@@ -1903,26 +1903,31 @@
       "url": "https://github.com/jeronimo701/MemoryOfShadow",
       "latestUrl": "https://github.com/jeronimo701/MemoryOfShadow/releases/latest",
       "latest": {
-        "tag": "v0.1.1",
-        "name": "Память Тени 0.1.1",
-        "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/tag/v0.1.1",
-        "date": "2026-12-05T03:07:40Z",
+        "tag": "v0.2.3",
+        "name": "Память Тени 0.2.3",
+        "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/tag/v0.2.3",
+        "date": "2026-12-05T09:17:18Z",
         "assets": [
           {
-            "name": "MemoryOfShadow-0.1.1-sources.zip",
-            "size": 1822913,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.1.1/MemoryOfShadow-0.1.1-sources.zip"
+            "name": "MemoryOfShadow-0.2.3-sources.zip",
+            "size": 1848220,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.3/MemoryOfShadow-0.2.3-sources.zip"
           },
           {
-            "name": "MemoryOfShadow-0.1.1.apk",
-            "size": 6649151,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.1.1/MemoryOfShadow-0.1.1.apk"
+            "name": "MemoryOfShadow-0.2.3.apk",
+            "size": 6776463,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.3/MemoryOfShadow-0.2.3.apk"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 190,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.3/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-05T03:07:40Z"
+      "updated": "2026-12-05T09:17:18Z"
     }
   ]
 }
