@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-05T09:17:52.472620+00:00",
+  "generatedAt": "2026-12-07T06:29:42.070377+00:00",
   "projects": [
     {
       "id": "NeonPlayer-Android",
@@ -1861,27 +1861,47 @@
       "icon": "wave",
       "color": "purple",
       "order": 31,
-      "note": "Android 13+ · команды и офлайн-диктовка · модель загружается отдельно",
+      "note": "Android 13+ · обычный APK или GigaAM v4 со встроенной моделью · офлайн-диктовка",
       "fork": false,
       "archived": false,
       "url": "https://github.com/jeronimo701/EvaShadow",
       "latestUrl": "https://github.com/jeronimo701/EvaShadow/releases/latest",
       "latest": {
-        "tag": "v0.3.1",
-        "name": "Тень Евы 0.3.1",
-        "url": "https://github.com/jeronimo701/EvaShadow/releases/tag/v0.3.1",
-        "date": "2026-12-05T03:07:35Z",
+        "tag": "v0.3.15",
+        "name": "Тень Евы 0.3.15",
+        "url": "https://github.com/jeronimo701/EvaShadow/releases/tag/v0.3.15",
+        "date": "2026-12-07T06:28:57Z",
         "assets": [
           {
-            "name": "EvaShadow-0.3.1.apk",
-            "size": 28374738,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.1/EvaShadow-0.3.1.apk"
+            "name": "EvaShadow-0.3.15-GigaAM-v4.apk",
+            "size": 188369240,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/EvaShadow-0.3.15-GigaAM-v4.apk"
+          },
+          {
+            "name": "EvaShadow-0.3.15-sources.zip",
+            "size": 44834420,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/EvaShadow-0.3.15-sources.zip"
+          },
+          {
+            "name": "EvaShadow-0.3.15.apk",
+            "size": 28673999,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/EvaShadow-0.3.15.apk"
+          },
+          {
+            "name": "GigaAM-v4-LICENSE.txt",
+            "size": 1082,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/GigaAM-v4-LICENSE.txt"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 371,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-05T03:07:35Z"
+      "updated": "2026-12-07T06:28:57Z"
     },
     {
       "id": "MemoryOfShadow",
@@ -1903,31 +1923,31 @@
       "url": "https://github.com/jeronimo701/MemoryOfShadow",
       "latestUrl": "https://github.com/jeronimo701/MemoryOfShadow/releases/latest",
       "latest": {
-        "tag": "v0.2.3",
-        "name": "Память Тени 0.2.3",
-        "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/tag/v0.2.3",
-        "date": "2026-12-05T09:17:18Z",
+        "tag": "v0.2.4",
+        "name": "Память Тени 0.2.4",
+        "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/tag/v0.2.4",
+        "date": "2026-12-07T06:28:59Z",
         "assets": [
           {
-            "name": "MemoryOfShadow-0.2.3-sources.zip",
-            "size": 1848220,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.3/MemoryOfShadow-0.2.3-sources.zip"
+            "name": "MemoryOfShadow-0.2.4-sources.zip",
+            "size": 1846172,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.4/MemoryOfShadow-0.2.4-sources.zip"
           },
           {
-            "name": "MemoryOfShadow-0.2.3.apk",
-            "size": 6776463,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.3/MemoryOfShadow-0.2.3.apk"
+            "name": "MemoryOfShadow-0.2.4.apk",
+            "size": 6772367,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.4/MemoryOfShadow-0.2.4.apk"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 190,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.3/SHA256SUMS.txt"
+            "size": 192,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.4/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-05T09:17:18Z"
+      "updated": "2026-12-07T06:28:59Z"
     }
   ]
 }
