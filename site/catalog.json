@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-08T07:15:33.116377+00:00",
+  "generatedAt": "2026-12-08T07:30:52.598799+00:00",
   "projects": [
     {
       "id": "NeonPlayer-Android",
@@ -1948,6 +1948,47 @@
       "preview": null,
       "channels": [],
       "updated": "2026-12-07T06:28:59Z"
+    },
+    {
+      "id": "rutracker-switch-tags",
+      "title": "RuTracker · метки Switch",
+      "description": "Метки RuTracker для Tampermonkey: цвета, свои правила и скрытие тем, область действия и автообновление через GitHub.",
+      "platforms": [
+        "scripts"
+      ],
+      "collections": [
+        "scripts"
+      ],
+      "category": "Tampermonkey",
+      "icon": "sliders",
+      "color": "purple",
+      "order": 33,
+      "note": "Цветные метки · свои правила и скрытие тем · автообновление через GitHub",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/rutracker-switch-tags",
+      "latestUrl": "https://github.com/jeronimo701/rutracker-switch-tags/releases/latest",
+      "latest": {
+        "tag": "v1.0.2",
+        "name": "RuTracker — метки Switch 1.0.2",
+        "url": "https://github.com/jeronimo701/rutracker-switch-tags/releases/tag/v1.0.2",
+        "date": "2026-12-08T07:29:47Z",
+        "assets": [
+          {
+            "name": "rutracker-switch-tags.user.js",
+            "size": 22421,
+            "url": "https://github.com/jeronimo701/rutracker-switch-tags/releases/download/v1.0.2/rutracker-switch-tags.user.js"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 97,
+            "url": "https://github.com/jeronimo701/rutracker-switch-tags/releases/download/v1.0.2/SHA256SUMS.txt"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-08T07:29:47Z"
     }
   ]
 }

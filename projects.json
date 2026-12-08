@@ -338,5 +338,16 @@
     "category": "Голос и заметки",
     "order": 32,
     "note": "Android 12+ · запись и воспроизведение самостоятельно · для расшифровки нужны Тень Евы и модель"
+  },
+  "rutracker-switch-tags": {
+    "title": "RuTracker · метки Switch",
+    "platforms": [
+      "scripts"
+    ],
+    "icon": "sliders",
+    "color": "purple",
+    "category": "Tampermonkey",
+    "order": 33,
+    "note": "Цветные метки · свои правила и скрытие тем · автообновление через GitHub"
   }
 }
