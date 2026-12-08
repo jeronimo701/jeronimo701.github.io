@@ -1,8 +1,17 @@
 """Build a public-only catalogue using GitHub's public user repository endpoint."""
 from __future__ import annotations
-import argparse, concurrent.futures, datetime, json, os, pathlib, subprocess, time, urllib.request, urllib.error
+import argparse, concurrent.futures, datetime, json, os, pathlib, re, subprocess, time, urllib.request, urllib.error
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 OWNER='jeronimo701'
+
+
+def matches_platform_asset(name, platform):
+    name = name.lower()
+    if re.search(r'(?:^|[-_.])(sources?|src)(?:[-_.]|$)', name):
+        return False
+    if platform == 'windows':
+        return name.endswith(('.exe', '.msi')) or (name.endswith('.zip') and 'android' not in name)
+    return name.endswith({'android': ('.apk',), 'switch': ('.nro',)}.get(platform, ()))
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--gh-path');args=parser.parse_args()
@@ -52,8 +61,7 @@ def main():
         # Separate OS releases can live in the same repository (e.g. KomandDok).
         if len(platforms)>1:
             for platform in platforms:
-                extensions={'android':('.apk',),'windows':('.exe','.msi','.zip'),'switch':('.nro',)}.get(platform,())
-                match=next((x for x in stable if any(a['name'].lower().endswith(extensions) for a in x['assets'])),None) if extensions else None
+                match=next((x for x in stable if any(matches_platform_asset(a['name'], platform) for a in x['assets'])),None)
                 if match:channels.append({'platform':platform,'url':match['html_url'],'tag':match['tag_name']})
         return {'id':name,'title':config.get('title',name),'description':repo.get('description') or 'Исходники и документация проекта.','platforms':platforms,'collections':config.get('collections',platforms),'category':config.get('category','Другое'),'icon':config.get('icon','terminal'),'color':config.get('color','blue'),'order':config.get('order',100),'note':config.get('note',''),'fork':repo['fork'],'archived':repo['archived'],'url':repo['html_url'],'latestUrl':repo['html_url']+'/releases/latest' if latest else None,'latest':release_view(latest),'preview':release_view(preview),'channels':channels,'updated':latest['published_at'] if latest else repo['pushed_at']}
     public=[x for x in repos if not x['private'] and x['name']!=OWNER+'.github.io']

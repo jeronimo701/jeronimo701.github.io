@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-07T06:29:42.070377+00:00",
+  "generatedAt": "2026-12-08T07:15:33.116377+00:00",
   "projects": [
     {
       "id": "NeonPlayer-Android",
@@ -240,25 +240,25 @@
       "url": "https://github.com/jeronimo701/UPScanner",
       "latestUrl": "https://github.com/jeronimo701/UPScanner/releases/latest",
       "latest": {
-        "tag": "release-2026-11-16",
-        "name": "UPScanner — Windows и Android 1.3 · 16.11.2026",
-        "url": "https://github.com/jeronimo701/UPScanner/releases/tag/release-2026-11-16",
-        "date": "2026-11-16T12:28:59Z",
+        "tag": "android-v1.4",
+        "name": "UPScanner Android 1.4",
+        "url": "https://github.com/jeronimo701/UPScanner/releases/tag/android-v1.4",
+        "date": "2026-12-08T07:14:09Z",
         "assets": [
           {
             "name": "SHA256SUMS.txt",
-            "size": 191,
-            "url": "https://github.com/jeronimo701/UPScanner/releases/download/release-2026-11-16/SHA256SUMS.txt"
+            "size": 194,
+            "url": "https://github.com/jeronimo701/UPScanner/releases/download/android-v1.4/SHA256SUMS.txt"
           },
           {
-            "name": "UPScanner-Android-1.3.apk",
-            "size": 13125739,
-            "url": "https://github.com/jeronimo701/UPScanner/releases/download/release-2026-11-16/UPScanner-Android-1.3.apk"
+            "name": "UPScanner-Android-1.4-sources.zip",
+            "size": 82211,
+            "url": "https://github.com/jeronimo701/UPScanner/releases/download/android-v1.4/UPScanner-Android-1.4-sources.zip"
           },
           {
-            "name": "UPScanner-Setup-2026-11-16.exe",
-            "size": 29986478,
-            "url": "https://github.com/jeronimo701/UPScanner/releases/download/release-2026-11-16/UPScanner-Setup-2026-11-16.exe"
+            "name": "UPScanner-Android-1.4.apk",
+            "size": 13133206,
+            "url": "https://github.com/jeronimo701/UPScanner/releases/download/android-v1.4/UPScanner-Android-1.4.apk"
           }
         ]
       },
@@ -271,11 +271,11 @@
         },
         {
           "platform": "android",
-          "url": "https://github.com/jeronimo701/UPScanner/releases/tag/release-2026-11-16",
-          "tag": "release-2026-11-16"
+          "url": "https://github.com/jeronimo701/UPScanner/releases/tag/android-v1.4",
+          "tag": "android-v1.4"
         }
       ],
-      "updated": "2026-11-16T12:28:59Z"
+      "updated": "2026-12-08T07:14:09Z"
     },
     {
       "id": "ConferenceDirector",
