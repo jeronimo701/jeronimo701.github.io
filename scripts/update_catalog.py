@@ -63,10 +63,17 @@ def main():
             for platform in platforms:
                 match=next((x for x in stable if any(matches_platform_asset(a['name'], platform) for a in x['assets'])),None)
                 if match:channels.append({'platform':platform,'url':match['html_url'],'tag':match['tag_name']})
-        return {'id':name,'title':config.get('title',name),'description':config.get('description') or repo.get('description') or 'Исходники и документация проекта.','platforms':platforms,'collections':config.get('collections',platforms),'category':config.get('category','Другое'),'icon':config.get('icon','terminal'),'color':config.get('color','blue'),'order':config.get('order',100),'note':config.get('note',''),'fork':repo['fork'],'archived':repo['archived'],'url':repo['html_url'],'latestUrl':repo['html_url']+'/releases/latest' if latest else None,'latest':release_view(latest),'preview':release_view(preview),'channels':channels,'updated':latest['published_at'] if latest else repo['pushed_at']}
+        result = {'id':name,'title':config.get('title',name),'description':config.get('description') or repo.get('description') or 'Исходники и документация проекта.','platforms':platforms,'collections':config.get('collections',platforms),'category':config.get('category','Другое'),'icon':config.get('icon','terminal'),'color':config.get('color','blue'),'order':config.get('order',100),'note':config.get('note',''),'fork':repo['fork'],'archived':repo['archived'],'url':repo['html_url'],'latestUrl':repo['html_url']+'/releases/latest' if latest else None,'latest':release_view(latest),'preview':release_view(preview),'channels':channels,'updated':latest['published_at'] if latest else repo['pushed_at']}
+        cards=[result]
+        for override in config.get('previewCards',[]):
+            release=next((r for r in releases if r['tag_name']==override['tag'] and not r['draft'] and r['prerelease']),None)
+            if release is None:
+                raise RuntimeError(f"Published prerelease not found: {name} {override['tag']}")
+            cards.append({**result,**{k:v for k,v in override.items() if k!='tag'},'latest':None,'latestUrl':None,'preview':release_view(release),'channels':[],'updated':release['published_at']})
+        return cards
     public=[x for x in repos if not x['private'] and x['name']!=OWNER+'.github.io']
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
-        projects=list(executor.map(project,public))
+        projects=[card for cards in executor.map(project,public) for card in cards]
     projects.sort(key=lambda p:(p['order'],p['title'].casefold()))
     result={'owner':OWNER,'generatedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'projects':projects}
     # Only minimal public metadata is emitted. No accounts, tokens or private repo names.
