@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-08T08:10:43.146307+00:00",
+  "generatedAt": "2026-12-08T14:11:55.143403+00:00",
   "projects": [
     {
       "id": "EvaShadow2",
@@ -16,52 +16,52 @@
       "icon": "wave",
       "color": "purple",
       "order": 0,
-      "note": "Основная развиваемая версия · beta.23 · Qwen не нужен для диктовки",
+      "note": "Основная развиваемая версия · beta.24 · Qwen не нужен для диктовки",
       "fork": false,
       "archived": false,
       "url": "https://github.com/jeronimo701/EvaShadow",
       "latestUrl": null,
       "latest": null,
       "preview": {
-        "tag": "v2.0.0-beta.23",
-        "name": "Тень Евы 2.0 · beta.23",
-        "url": "https://github.com/jeronimo701/EvaShadow/releases/tag/v2.0.0-beta.23",
-        "date": "2026-12-08T08:01:28Z",
+        "tag": "v2.0.0-beta.24",
+        "name": "Тень Евы 2.0 · beta.24",
+        "url": "https://github.com/jeronimo701/EvaShadow/releases/tag/v2.0.0-beta.24",
+        "date": "2026-12-08T14:10:59Z",
         "assets": [
           {
             "name": "ASSET-NOTICE.md",
             "size": 407,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.23/ASSET-NOTICE.md"
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.24/ASSET-NOTICE.md"
           },
           {
-            "name": "EvaShadow2-2.0.0-beta.23-sources.zip",
-            "size": 52591813,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.23/EvaShadow2-2.0.0-beta.23-sources.zip"
+            "name": "EvaShadow2-2.0.0-beta.24-sources.zip",
+            "size": 52594454,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.24/EvaShadow2-2.0.0-beta.24-sources.zip"
           },
           {
-            "name": "EvaShadow2-2.0.0-beta.23.apk",
-            "size": 36032153,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.23/EvaShadow2-2.0.0-beta.23.apk"
+            "name": "EvaShadow2-2.0.0-beta.24.apk",
+            "size": 36044640,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.24/EvaShadow2-2.0.0-beta.24.apk"
           },
           {
             "name": "LICENSE",
             "size": 1096,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.23/LICENSE"
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.24/LICENSE"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 448,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.23/SHA256SUMS.txt"
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.24/SHA256SUMS.txt"
           },
           {
             "name": "THIRD-PARTY-NOTICES.md",
             "size": 2270,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.23/THIRD-PARTY-NOTICES.md"
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.24/THIRD-PARTY-NOTICES.md"
           }
         ]
       },
       "channels": [],
-      "updated": "2026-12-08T08:01:28Z"
+      "updated": "2026-12-08T14:10:59Z"
     },
     {
       "id": "MemoryOfShadow",
@@ -2065,6 +2065,54 @@
       "preview": null,
       "channels": [],
       "updated": "2026-12-08T07:34:23Z"
+    },
+    {
+      "id": "na-rayone",
+      "title": "na-rayone",
+      "description": "На районе: русская доска поручений с картой, общими ссылками и локальными фото.",
+      "platforms": [
+        "other"
+      ],
+      "collections": [
+        "other"
+      ],
+      "category": "Другое",
+      "icon": "terminal",
+      "color": "blue",
+      "order": 100,
+      "note": "",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/na-rayone",
+      "latestUrl": null,
+      "latest": null,
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-08T10:15:22Z"
+    },
+    {
+      "id": "na-rayone-rooms",
+      "title": "na-rayone-rooms",
+      "description": "Исходники и документация проекта.",
+      "platforms": [
+        "other"
+      ],
+      "collections": [
+        "other"
+      ],
+      "category": "Другое",
+      "icon": "terminal",
+      "color": "blue",
+      "order": 100,
+      "note": "",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/na-rayone-rooms",
+      "latestUrl": null,
+      "latest": null,
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-08T13:25:14Z"
     }
   ]
 }
