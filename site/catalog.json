@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-08T07:35:01.336598+00:00",
+  "generatedAt": "2026-12-08T08:02:50.738704+00:00",
   "projects": [
     {
       "id": "NeonPlayer-Android",
@@ -1848,9 +1848,70 @@
       "updated": "2026-12-04T11:28:27Z"
     },
     {
+      "id": "MemoryOfShadow",
+      "title": "Память Тени",
+      "description": "Отдельный голосовой блокнот и дополнение к Феечке. Запись и прослушивание работают самостоятельно; для офлайн-расшифровки выбирайте Тень Евы 1.x или 2.0.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "category": "Голос и заметки",
+      "icon": "document",
+      "color": "purple",
+      "order": 31,
+      "note": "0.2.5 · выбор 1.x / 2.0 в настройках записи · в «Авто» приоритет у первой",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/MemoryOfShadow",
+      "latestUrl": "https://github.com/jeronimo701/MemoryOfShadow/releases/latest",
+      "latest": {
+        "tag": "v0.2.5",
+        "name": "Память Тени 0.2.5",
+        "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/tag/v0.2.5",
+        "date": "2026-12-08T08:01:29Z",
+        "assets": [
+          {
+            "name": "BRAND_NOTICE.txt",
+            "size": 6170,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.5/BRAND_NOTICE.txt"
+          },
+          {
+            "name": "LICENSE",
+            "size": 35202,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.5/LICENSE"
+          },
+          {
+            "name": "MemoryOfShadow-0.2.5-sources.zip",
+            "size": 2371964,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.5/MemoryOfShadow-0.2.5-sources.zip"
+          },
+          {
+            "name": "MemoryOfShadow-0.2.5.apk",
+            "size": 6772367,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.5/MemoryOfShadow-0.2.5.apk"
+          },
+          {
+            "name": "PROJECT_ORIGIN.md",
+            "size": 1203,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.5/PROJECT_ORIGIN.md"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 436,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.5/SHA256SUMS.txt"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-08T08:01:29Z"
+    },
+    {
       "id": "EvaShadow",
-      "title": "Тень Евы",
-      "description": "Тень Евы — голосовая помощница и офлайн-диктовка для Android 13+. Модели загружаются отдельно; работает с блокнотом «Память Тени». Код MIT.",
+      "title": "Тень Евы 1.x",
+      "description": "Лёгкая самостоятельная версия для офлайн-диктовки. Не требуется для 2.0; новые функции развиваются в 2.0, здесь — необходимые исправления.",
       "platforms": [
         "android"
       ],
@@ -1860,8 +1921,8 @@
       "category": "Голос и заметки",
       "icon": "wave",
       "color": "purple",
-      "order": 31,
-      "note": "Android 13+ · обычный APK или GigaAM v4 со встроенной моделью · офлайн-диктовка",
+      "order": 32,
+      "note": "1.x · Android 13+ · версия 2.0 — в отдельном блоке выше",
       "fork": false,
       "archived": false,
       "url": "https://github.com/jeronimo701/EvaShadow",
@@ -1902,52 +1963,6 @@
       "preview": null,
       "channels": [],
       "updated": "2026-12-07T06:28:57Z"
-    },
-    {
-      "id": "MemoryOfShadow",
-      "title": "Память Тени",
-      "description": "Память Тени — локальный диктофон и голосовой блокнот для Android. Офлайн-расшифровка через Тень Евы; независимая адаптация Govorun Echo, GPL-3.0-or-later.",
-      "platforms": [
-        "android"
-      ],
-      "collections": [
-        "android"
-      ],
-      "category": "Голос и заметки",
-      "icon": "document",
-      "color": "purple",
-      "order": 32,
-      "note": "Android 12+ · запись и воспроизведение самостоятельно · для расшифровки нужны Тень Евы и модель",
-      "fork": false,
-      "archived": false,
-      "url": "https://github.com/jeronimo701/MemoryOfShadow",
-      "latestUrl": "https://github.com/jeronimo701/MemoryOfShadow/releases/latest",
-      "latest": {
-        "tag": "v0.2.4",
-        "name": "Память Тени 0.2.4",
-        "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/tag/v0.2.4",
-        "date": "2026-12-07T06:28:59Z",
-        "assets": [
-          {
-            "name": "MemoryOfShadow-0.2.4-sources.zip",
-            "size": 1846172,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.4/MemoryOfShadow-0.2.4-sources.zip"
-          },
-          {
-            "name": "MemoryOfShadow-0.2.4.apk",
-            "size": 6772367,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.4/MemoryOfShadow-0.2.4.apk"
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "size": 192,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.4/SHA256SUMS.txt"
-          }
-        ]
-      },
-      "preview": null,
-      "channels": [],
-      "updated": "2026-12-07T06:28:59Z"
     },
     {
       "id": "rutracker-switch-tags",
