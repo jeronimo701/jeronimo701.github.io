@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-08T14:11:55.143403+00:00",
+  "generatedAt": "2026-12-09T07:16:48.330814+00:00",
   "projects": [
     {
       "id": "EvaShadow2",
@@ -2067,6 +2067,47 @@
       "updated": "2026-12-08T07:34:23Z"
     },
     {
+      "id": "na-rayone-rooms",
+      "title": "На районе",
+      "description": "Поручения на карте для себя, семьи и команды: личная доска без регистрации, закрытые комнаты и дедлайны.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "category": "Поручения и команды",
+      "icon": "layers",
+      "color": "green",
+      "order": 34,
+      "note": "Android и веб-версия · шесть тем · кэш просмотренных областей карты",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/na-rayone-rooms",
+      "latestUrl": "https://github.com/jeronimo701/na-rayone-rooms/releases/latest",
+      "latest": {
+        "tag": "v0.2.13",
+        "name": "На районе 0.2.13 · Кэш карты",
+        "url": "https://github.com/jeronimo701/na-rayone-rooms/releases/tag/v0.2.13",
+        "date": "2026-12-09T06:29:55Z",
+        "assets": [
+          {
+            "name": "NaRayone-Rooms-0.2.13.apk",
+            "size": 702990,
+            "url": "https://github.com/jeronimo701/na-rayone-rooms/releases/download/v0.2.13/NaRayone-Rooms-0.2.13.apk"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 92,
+            "url": "https://github.com/jeronimo701/na-rayone-rooms/releases/download/v0.2.13/SHA256SUMS.txt"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-09T06:29:55Z"
+    },
+    {
       "id": "na-rayone",
       "title": "na-rayone",
       "description": "На районе: русская доска поручений с картой, общими ссылками и локальными фото.",
@@ -2089,30 +2130,6 @@
       "preview": null,
       "channels": [],
       "updated": "2026-12-08T10:15:22Z"
-    },
-    {
-      "id": "na-rayone-rooms",
-      "title": "na-rayone-rooms",
-      "description": "Исходники и документация проекта.",
-      "platforms": [
-        "other"
-      ],
-      "collections": [
-        "other"
-      ],
-      "category": "Другое",
-      "icon": "terminal",
-      "color": "blue",
-      "order": 100,
-      "note": "",
-      "fork": false,
-      "archived": false,
-      "url": "https://github.com/jeronimo701/na-rayone-rooms",
-      "latestUrl": null,
-      "latest": null,
-      "preview": null,
-      "channels": [],
-      "updated": "2026-12-08T13:25:14Z"
     }
   ]
 }
