@@ -373,5 +373,17 @@
     "order": 34,
     "description": "Поручения на карте для себя, семьи и команды: личная доска без регистрации, закрытые комнаты и дедлайны.",
     "note": "Android и веб-версия · шесть тем · кэш просмотренных областей карты"
+  },
+  "MultiToolHub-Engineers": {
+    "title": "MultiTool Hub Engineers",
+    "platforms": [
+      "windows"
+    ],
+    "icon": "sliders",
+    "color": "blue",
+    "category": "Сервисные инструменты",
+    "order": 35,
+    "description": "Печать и проверка принтеров, HID/COM-сканеров и дисплеев, таблицы ККТ и каталог гарантии. Hub с веб-интерфейсом и клиент Connect.",
+    "note": "Windows x64 · portable и установщик · Python уже в комплекте"
   }
 }

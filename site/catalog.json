@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-09T07:16:48.330814+00:00",
+  "generatedAt": "2026-12-09T07:59:05.398523+00:00",
   "projects": [
     {
       "id": "EvaShadow2",
@@ -2106,6 +2106,62 @@
       "preview": null,
       "channels": [],
       "updated": "2026-12-09T06:29:55Z"
+    },
+    {
+      "id": "MultiToolHub-Engineers",
+      "title": "MultiTool Hub Engineers",
+      "description": "Печать и проверка принтеров, HID/COM-сканеров и дисплеев, таблицы ККТ и каталог гарантии. Hub с веб-интерфейсом и клиент Connect.",
+      "platforms": [
+        "windows"
+      ],
+      "collections": [
+        "windows"
+      ],
+      "category": "Сервисные инструменты",
+      "icon": "sliders",
+      "color": "blue",
+      "order": 35,
+      "note": "Windows x64 · portable и установщик · Python уже в комплекте",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/MultiToolHub-Engineers",
+      "latestUrl": "https://github.com/jeronimo701/MultiToolHub-Engineers/releases/latest",
+      "latest": {
+        "tag": "v1.0.1",
+        "name": "MultiTool Hub Engineers 1.0.1",
+        "url": "https://github.com/jeronimo701/MultiToolHub-Engineers/releases/tag/v1.0.1",
+        "date": "2026-12-09T07:57:58Z",
+        "assets": [
+          {
+            "name": "MultiToolHub-Engineers-1.0.1-Licenses.zip",
+            "size": 223407,
+            "url": "https://github.com/jeronimo701/MultiToolHub-Engineers/releases/download/v1.0.1/MultiToolHub-Engineers-1.0.1-Licenses.zip"
+          },
+          {
+            "name": "MultiToolHub-Engineers-1.0.1-Portable.zip",
+            "size": 74705613,
+            "url": "https://github.com/jeronimo701/MultiToolHub-Engineers/releases/download/v1.0.1/MultiToolHub-Engineers-1.0.1-Portable.zip"
+          },
+          {
+            "name": "MultiToolHub-Engineers-1.0.1-Sources.zip",
+            "size": 702390,
+            "url": "https://github.com/jeronimo701/MultiToolHub-Engineers/releases/download/v1.0.1/MultiToolHub-Engineers-1.0.1-Sources.zip"
+          },
+          {
+            "name": "MultiToolHub_Engineers_Setup_1.0.1.exe",
+            "size": 68986965,
+            "url": "https://github.com/jeronimo701/MultiToolHub-Engineers/releases/download/v1.0.1/MultiToolHub_Engineers_Setup_1.0.1.exe"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 432,
+            "url": "https://github.com/jeronimo701/MultiToolHub-Engineers/releases/download/v1.0.1/SHA256SUMS.txt"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-09T07:57:58Z"
     },
     {
       "id": "na-rayone",
