@@ -209,7 +209,7 @@
     "note": "Встроенный TorrServer · Android 9+ для этих сборок"
   },
   "JacRed-Android": {
-    "title": "JacRed Android",
+    "title": "JacRed для Android",
     "platforms": [
       "android"
     ],
@@ -385,5 +385,41 @@
     "order": 35,
     "description": "Печать и проверка принтеров, HID/COM-сканеров и дисплеев, таблицы ККТ и каталог гарантии. Hub с веб-интерфейсом и клиент Connect.",
     "note": "Windows x64 · portable и установщик · Python уже в комплекте"
+  },
+  "LapkiEva": {
+    "title": "Лапки Евы",
+    "platforms": [
+      "android"
+    ],
+    "icon": "sliders",
+    "color": "purple",
+    "category": "Голос и заметки",
+    "order": 0.7,
+    "description": "Клавиатура с обычной и раздельной раскладкой, свайпом, жестами редактирования и офлайн-диктовкой.",
+    "note": "Android 12+ · ARM64 · диктовка с загруженной моделью"
+  },
+  "EvaDay": {
+    "title": "День Евы",
+    "platforms": [
+      "android"
+    ],
+    "icon": "document",
+    "color": "orange",
+    "category": "Работа",
+    "order": 0.9,
+    "description": "Календарь, будильники, таймер и геозоны. Выбор места на OpenStreetMap или OpenFreeMap.",
+    "note": "Android 8+ · тестовая сборка · правила будильников 2026/27"
+  },
+  "EvaBag": {
+    "title": "Мешочек Евы",
+    "platforms": [
+      "android"
+    ],
+    "icon": "folder",
+    "color": "green",
+    "category": "Голос и заметки",
+    "order": 0.8,
+    "description": "Каталог и загрузчик общих офлайн-моделей речи и текста для совместимых приложений Евы.",
+    "note": "Модели загружаются отдельно · для Тени, Памяти и Лапок"
   }
 }
