@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-09T07:59:05.398523+00:00",
+  "generatedAt": "2026-12-15T21:22:08.414726+00:00",
   "projects": [
     {
       "id": "EvaShadow2",
@@ -83,46 +83,169 @@
       "url": "https://github.com/jeronimo701/MemoryOfShadow",
       "latestUrl": "https://github.com/jeronimo701/MemoryOfShadow/releases/latest",
       "latest": {
-        "tag": "v0.2.5",
-        "name": "Память Тени 0.2.5",
-        "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/tag/v0.2.5",
-        "date": "2026-12-08T08:01:29Z",
+        "tag": "v1.13.0",
+        "name": "Память Евы 1.13",
+        "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/tag/v1.13.0",
+        "date": "2026-12-12T13:02:52Z",
         "assets": [
           {
-            "name": "BRAND_NOTICE.txt",
-            "size": 6170,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.5/BRAND_NOTICE.txt"
+            "name": "MemoryOfShadow-1.13-sources.zip",
+            "size": 44805621,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v1.13.0/MemoryOfShadow-1.13-sources.zip"
           },
           {
-            "name": "LICENSE",
-            "size": 35202,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.5/LICENSE"
-          },
-          {
-            "name": "MemoryOfShadow-0.2.5-sources.zip",
-            "size": 2371964,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.5/MemoryOfShadow-0.2.5-sources.zip"
-          },
-          {
-            "name": "MemoryOfShadow-0.2.5.apk",
-            "size": 6772367,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.5/MemoryOfShadow-0.2.5.apk"
-          },
-          {
-            "name": "PROJECT_ORIGIN.md",
-            "size": 1203,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.5/PROJECT_ORIGIN.md"
+            "name": "MemoryOfShadow-1.13.apk",
+            "size": 60787945,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v1.13.0/MemoryOfShadow-1.13.apk"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 436,
-            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v0.2.5/SHA256SUMS.txt"
+            "size": 188,
+            "url": "https://github.com/jeronimo701/MemoryOfShadow/releases/download/v1.13.0/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-08T08:01:29Z"
+      "updated": "2026-12-12T13:02:52Z"
+    },
+    {
+      "id": "LapkiEva",
+      "title": "Лапки Евы",
+      "description": "Клавиатура с обычной и раздельной раскладкой, свайпом, жестами редактирования и офлайн-диктовкой.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "category": "Голос и заметки",
+      "icon": "sliders",
+      "color": "purple",
+      "order": 0.7,
+      "note": "Android 12+ · ARM64 · диктовка с загруженной моделью",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/LapkiEva",
+      "latestUrl": "https://github.com/jeronimo701/LapkiEva/releases/latest",
+      "latest": {
+        "tag": "v1.1.11",
+        "name": "Лапки Евы 1.1.11",
+        "url": "https://github.com/jeronimo701/LapkiEva/releases/tag/v1.1.11",
+        "date": "2026-12-14T04:11:29Z",
+        "assets": [
+          {
+            "name": "LapkiEva-1.1.11-arm64-v8a.apk",
+            "size": 131144836,
+            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.11/LapkiEva-1.1.11-arm64-v8a.apk"
+          },
+          {
+            "name": "LapkiEva-1.1.11-sources.zip",
+            "size": 98545200,
+            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.11/LapkiEva-1.1.11-sources.zip"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 192,
+            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.11/SHA256SUMS.txt"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-14T04:11:29Z"
+    },
+    {
+      "id": "EvaBag",
+      "title": "Мешочек Евы",
+      "description": "Каталог и загрузчик общих офлайн-моделей речи и текста для совместимых приложений Евы.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "category": "Голос и заметки",
+      "icon": "folder",
+      "color": "green",
+      "order": 0.8,
+      "note": "Модели загружаются отдельно · для Тени, Памяти и Лапок",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/EvaBag",
+      "latestUrl": "https://github.com/jeronimo701/EvaBag/releases/latest",
+      "latest": {
+        "tag": "v1.0.3",
+        "name": "Мешочек Евы 1.0.3",
+        "url": "https://github.com/jeronimo701/EvaBag/releases/tag/v1.0.3",
+        "date": "2026-12-12T13:01:58Z",
+        "assets": [
+          {
+            "name": "EvaBag-1.0.3-sources.zip",
+            "size": 3813202,
+            "url": "https://github.com/jeronimo701/EvaBag/releases/download/v1.0.3/EvaBag-1.0.3-sources.zip"
+          },
+          {
+            "name": "EvaBag-1.0.3.apk",
+            "size": 3253097,
+            "url": "https://github.com/jeronimo701/EvaBag/releases/download/v1.0.3/EvaBag-1.0.3.apk"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 174,
+            "url": "https://github.com/jeronimo701/EvaBag/releases/download/v1.0.3/SHA256SUMS.txt"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-12T13:01:58Z"
+    },
+    {
+      "id": "EvaDay",
+      "title": "День Евы",
+      "description": "Календарь, будильники, таймер и геозоны. Выбор места на OpenStreetMap или OpenFreeMap.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "category": "Работа",
+      "icon": "document",
+      "color": "orange",
+      "order": 0.9,
+      "note": "Android 8+ · тестовая сборка · правила будильников 2026/27",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/EvaDay",
+      "latestUrl": "https://github.com/jeronimo701/EvaDay/releases/latest",
+      "latest": {
+        "tag": "v0.1.12",
+        "name": "День Евы 0.1.12",
+        "url": "https://github.com/jeronimo701/EvaDay/releases/tag/v0.1.12",
+        "date": "2026-12-14T04:28:10Z",
+        "assets": [
+          {
+            "name": "EvaDay-0.1.12-sources.zip",
+            "size": 550322,
+            "url": "https://github.com/jeronimo701/EvaDay/releases/download/v0.1.12/EvaDay-0.1.12-sources.zip"
+          },
+          {
+            "name": "EvaDay-0.1.12-test.apk",
+            "size": 652118,
+            "url": "https://github.com/jeronimo701/EvaDay/releases/download/v0.1.12/EvaDay-0.1.12-test.apk"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 183,
+            "url": "https://github.com/jeronimo701/EvaDay/releases/download/v0.1.12/SHA256SUMS.txt"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-14T04:28:10Z"
     },
     {
       "id": "NeonPlayer-Android",
@@ -566,6 +689,106 @@
       "preview": null,
       "channels": [],
       "updated": "2026-11-23T06:22:37Z"
+    },
+    {
+      "id": "Eva-to-Drive",
+      "title": "Eva to Drive",
+      "description": "Личный Telegram-диск на Windows и доступ к тому же диску через EvaFiles на Android. Общий индекс, файлы по запросу.",
+      "platforms": [
+        "windows",
+        "android"
+      ],
+      "collections": [
+        "windows",
+        "android"
+      ],
+      "category": "Файлы и хранение",
+      "icon": "folder",
+      "color": "blue",
+      "order": 7.1,
+      "note": "Тестовые модификации · Windows и Android скачиваются отдельно · авторство оригинальных компонентов сохранено",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/Eva-to-Drive",
+      "latestUrl": null,
+      "latest": null,
+      "preview": {
+        "tag": "windows-v0.11.2-ru.8",
+        "name": "Eva to Drive · 0.11.2-ru.8 · Windows x64",
+        "url": "https://github.com/jeronimo701/Eva-to-Drive/releases/tag/windows-v0.11.2-ru.8",
+        "date": "2026-12-15T20:00:59Z",
+        "assets": [
+          {
+            "name": "Tele2Drive-RU-0.11.2-ru.8-personal-source.zip",
+            "size": 215706,
+            "url": "https://github.com/jeronimo701/Eva-to-Drive/releases/download/windows-v0.11.2-ru.8/Tele2Drive-RU-0.11.2-ru.8-personal-source.zip"
+          },
+          {
+            "name": "Tele2Drive-RU-0.11.2-ru.8-Windows-x64.zip",
+            "size": 192699079,
+            "url": "https://github.com/jeronimo701/Eva-to-Drive/releases/download/windows-v0.11.2-ru.8/Tele2Drive-RU-0.11.2-ru.8-Windows-x64.zip"
+          }
+        ]
+      },
+      "channels": [
+        {
+          "platform": "windows",
+          "url": "https://github.com/jeronimo701/Eva-to-Drive/releases/tag/windows-v0.11.2-ru.8",
+          "tag": "windows-v0.11.2-ru.8"
+        },
+        {
+          "platform": "android",
+          "url": "https://github.com/jeronimo701/Eva-to-Drive/releases/tag/android-v0.1.6-beta.1",
+          "tag": "android-v0.1.6-beta.1"
+        }
+      ],
+      "updated": "2026-12-15T20:01:02Z"
+    },
+    {
+      "id": "EvaBooksTransfer",
+      "title": "Полка от Евы",
+      "description": "Книги на XTEINK по Wi-Fi, каталоги OPDS и подготовка карты памяти на читалке или в ZIP.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "category": "Книги и чтение",
+      "icon": "document",
+      "color": "green",
+      "order": 7.2,
+      "note": "Предварительная Android-сборка · APK и исходники в релизе",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/EvaBooksTransfer",
+      "latestUrl": null,
+      "latest": null,
+      "preview": {
+        "tag": "v0.1.12",
+        "name": "Полка от Евы 0.1.12 · первый публичный пререлиз",
+        "url": "https://github.com/jeronimo701/EvaBooksTransfer/releases/tag/v0.1.12",
+        "date": "2026-12-15T14:18:58Z",
+        "assets": [
+          {
+            "name": "EvaBooksTransfer-0.1.12-source.zip",
+            "size": 4566142,
+            "url": "https://github.com/jeronimo701/EvaBooksTransfer/releases/download/v0.1.12/EvaBooksTransfer-0.1.12-source.zip"
+          },
+          {
+            "name": "EvaBooksTransfer-0.1.12.apk",
+            "size": 4602802,
+            "url": "https://github.com/jeronimo701/EvaBooksTransfer/releases/download/v0.1.12/EvaBooksTransfer-0.1.12.apk"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 196,
+            "url": "https://github.com/jeronimo701/EvaBooksTransfer/releases/download/v0.1.12/SHA256SUMS.txt"
+          }
+        ]
+      },
+      "channels": [],
+      "updated": "2026-12-15T14:18:58Z"
     },
     {
       "id": "AndroidArtifactsCleaner",
@@ -1331,7 +1554,7 @@
     },
     {
       "id": "JacRed-Android",
-      "title": "JacRed Android",
+      "title": "JacRed для Android",
       "description": "Android-клиент для JacRed и jac.red: онлайн-поиск раздач, magnet и .torrent, интерфейс телефона и Android TV.",
       "platforms": [
         "android"
@@ -1349,56 +1572,31 @@
       "url": "https://github.com/jeronimo701/JacRed-Android",
       "latestUrl": "https://github.com/jeronimo701/JacRed-Android/releases/latest",
       "latest": {
-        "tag": "v0.2.0",
-        "name": "JacRed-Android 0.2.0",
-        "url": "https://github.com/jeronimo701/JacRed-Android/releases/tag/v0.2.0",
-        "date": "2026-11-27T16:46:53Z",
+        "tag": "v0.2.1",
+        "name": "JacRed для Android 0.2.1",
+        "url": "https://github.com/jeronimo701/JacRed-Android/releases/tag/v0.2.1",
+        "date": "2026-12-14T05:22:26Z",
         "assets": [
           {
-            "name": "CHANGELOG.md",
-            "size": 4455,
-            "url": "https://github.com/jeronimo701/JacRed-Android/releases/download/v0.2.0/CHANGELOG.md"
+            "name": "JacRed-0.2.1-TV-QA-combined-source.zip",
+            "size": 1622478,
+            "url": "https://github.com/jeronimo701/JacRed-Android/releases/download/v0.2.1/JacRed-0.2.1-TV-QA-combined-source.zip"
           },
           {
-            "name": "JacRed-Android-0.2.0.apk",
-            "size": 5321237,
-            "url": "https://github.com/jeronimo701/JacRed-Android/releases/download/v0.2.0/JacRed-Android-0.2.0.apk"
-          },
-          {
-            "name": "LICENSE-SCOPE.md",
-            "size": 333,
-            "url": "https://github.com/jeronimo701/JacRed-Android/releases/download/v0.2.0/LICENSE-SCOPE.md"
-          },
-          {
-            "name": "LICENSE.txt",
-            "size": 10106,
-            "url": "https://github.com/jeronimo701/JacRed-Android/releases/download/v0.2.0/LICENSE.txt"
-          },
-          {
-            "name": "PUBLICATION-VALIDATION.md",
-            "size": 1226,
-            "url": "https://github.com/jeronimo701/JacRed-Android/releases/download/v0.2.0/PUBLICATION-VALIDATION.md"
-          },
-          {
-            "name": "README.md",
-            "size": 5084,
-            "url": "https://github.com/jeronimo701/JacRed-Android/releases/download/v0.2.0/README.md"
+            "name": "JacRed-Android-0.2.1.apk",
+            "size": 5242873,
+            "url": "https://github.com/jeronimo701/JacRed-Android/releases/download/v0.2.1/JacRed-Android-0.2.1.apk"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 587,
-            "url": "https://github.com/jeronimo701/JacRed-Android/releases/download/v0.2.0/SHA256SUMS.txt"
-          },
-          {
-            "name": "THIRD-PARTY.md",
-            "size": 2332,
-            "url": "https://github.com/jeronimo701/JacRed-Android/releases/download/v0.2.0/THIRD-PARTY.md"
+            "size": 198,
+            "url": "https://github.com/jeronimo701/JacRed-Android/releases/download/v0.2.1/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-11-27T16:46:53Z"
+      "updated": "2026-12-14T05:22:26Z"
     },
     {
       "id": "Adaptive-TV-Launcher",
@@ -1723,42 +1921,200 @@
       "icon": "grid",
       "color": "orange",
       "order": 26,
-      "note": "ESP8266 3.2.0 · S2 Mini 3.8.1 / 4.2. Выбор комплекта — на главной странице репозитория.",
+      "note": "Накладка ESP8266 3.2.0 от 15 декабря · применяется поверх полного базового комплекта. S2 Mini и Android — отдельные карточки.",
       "fork": true,
       "archived": false,
       "url": "https://github.com/jeronimo701/FireLamp-Portable",
-      "latestUrl": "https://github.com/jeronimo701/FireLamp-Portable/releases/latest",
+      "latestUrl": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/v3.2.0-esp8266-cumulative.1",
       "latest": {
-        "tag": "v3.2.0-portable.2",
-        "name": "FireLamp Portable 2 — меню RU/EN, небольшой патч",
-        "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/v3.2.0-portable.2",
-        "date": "2026-12-02T15:59:07Z",
+        "tag": "v3.2.0-esp8266-cumulative.1",
+        "name": "FireLamp 3.2.0 ESP8266 — единый патч",
+        "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/v3.2.0-esp8266-cumulative.1",
+        "date": "2026-12-15T18:04:35Z",
         "assets": [
           {
-            "name": "FireLamp_Builder_Menu_source-update.zip",
-            "size": 20018,
-            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-portable.2/FireLamp_Builder_Menu_source-update.zip"
-          },
-          {
-            "name": "FireLamp_Builder_Menu_update.zip",
-            "size": 19931,
-            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-portable.2/FireLamp_Builder_Menu_update.zip"
-          },
-          {
-            "name": "SHA256SUMS.txt",
-            "size": 207,
-            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-portable.2/SHA256SUMS.txt"
-          },
-          {
-            "name": "verification-report.json",
-            "size": 1736,
-            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-portable.2/verification-report.json"
+            "name": "FireLamp-3.2.0-ESP8266-Cumulative-1215.zip",
+            "size": 285467,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-esp8266-cumulative.1/FireLamp-3.2.0-ESP8266-Cumulative-1215.zip"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-02T15:59:07Z"
+      "updated": "2026-12-15T18:04:35Z"
+    },
+    {
+      "id": "FireLamp-S2-381",
+      "title": "FireLamp · S2 Mini 3.8.1",
+      "description": "FireLamp Portable: ESP8266 3.2.0 и Wemos S2 Mini 3.8.1 / 4.2. Полные комплекты Windows x64, отдельные ветки, удобные билдеры.",
+      "platforms": [
+        "windows"
+      ],
+      "collections": [
+        "windows"
+      ],
+      "category": "Лампы и ESP8266 / ESP32",
+      "icon": "grid",
+      "color": "orange",
+      "order": 26.1,
+      "note": "Полный комплект для ESP32-S2 · не для ESP8266",
+      "fork": true,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/FireLamp-Portable",
+      "latestUrl": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/s2mini-3.8.1-portable-1",
+      "latest": {
+        "tag": "s2mini-3.8.1-portable-1",
+        "name": "FireLamp 3.8.1 · Wemos S2 Mini — полный комплект",
+        "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/s2mini-3.8.1-portable-1",
+        "date": "2026-12-03T06:43:14Z",
+        "assets": [
+          {
+            "name": "FireLamp-3.8.1-S2Mini-GitHub.zip",
+            "size": 697344301,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-3.8.1-portable-1/FireLamp-3.8.1-S2Mini-GitHub.zip"
+          },
+          {
+            "name": "partial-update-verification.json",
+            "size": 799,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-3.8.1-portable-1/partial-update-verification.json"
+          },
+          {
+            "name": "publication-verification.json",
+            "size": 1549,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-3.8.1-portable-1/publication-verification.json"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 100,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-3.8.1-portable-1/SHA256SUMS.txt"
+          },
+          {
+            "name": "verification.json",
+            "size": 390,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-3.8.1-portable-1/verification.json"
+          },
+          {
+            "name": "wiring-s2mini.png",
+            "size": 107530,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-3.8.1-portable-1/wiring-s2mini.png"
+          },
+          {
+            "name": "WIRING.txt",
+            "size": 3177,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-3.8.1-portable-1/WIRING.txt"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-03T06:43:14Z"
+    },
+    {
+      "id": "FireLamp-S2-42",
+      "title": "FireLamp · S2 Mini 4.2",
+      "description": "FireLamp Portable: ESP8266 3.2.0 и Wemos S2 Mini 3.8.1 / 4.2. Полные комплекты Windows x64, отдельные ветки, удобные билдеры.",
+      "platforms": [
+        "windows"
+      ],
+      "collections": [
+        "windows"
+      ],
+      "category": "Лампы и ESP8266 / ESP32",
+      "icon": "grid",
+      "color": "orange",
+      "order": 26.2,
+      "note": "Полный комплект для ESP32-S2 · не для ESP8266",
+      "fork": true,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/FireLamp-Portable",
+      "latestUrl": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/s2mini-4.2-portable-1",
+      "latest": {
+        "tag": "s2mini-4.2-portable-1",
+        "name": "FireLamp 4.2 · Wemos S2 Mini — полный комплект",
+        "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/s2mini-4.2-portable-1",
+        "date": "2026-12-03T06:43:15Z",
+        "assets": [
+          {
+            "name": "FireLamp-4.2-S2Mini-GitHub.zip",
+            "size": 620465549,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-4.2-portable-1/FireLamp-4.2-S2Mini-GitHub.zip"
+          },
+          {
+            "name": "partial-update-verification.json",
+            "size": 799,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-4.2-portable-1/partial-update-verification.json"
+          },
+          {
+            "name": "publication-verification.json",
+            "size": 1457,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-4.2-portable-1/publication-verification.json"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 98,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-4.2-portable-1/SHA256SUMS.txt"
+          },
+          {
+            "name": "verification.json",
+            "size": 312,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-4.2-portable-1/verification.json"
+          },
+          {
+            "name": "wiring-s2mini.png",
+            "size": 107530,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-4.2-portable-1/wiring-s2mini.png"
+          },
+          {
+            "name": "WIRING.txt",
+            "size": 3177,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/s2mini-4.2-portable-1/WIRING.txt"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-03T06:43:15Z"
+    },
+    {
+      "id": "FireLamp-Android",
+      "title": "FireLamp · Android",
+      "description": "FireLamp Portable: ESP8266 3.2.0 и Wemos S2 Mini 3.8.1 / 4.2. Полные комплекты Windows x64, отдельные ветки, удобные билдеры.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "category": "Лампы и ESP8266 / ESP32",
+      "icon": "grid",
+      "color": "orange",
+      "order": 26.3,
+      "note": "Пульт лампы · отдельное Android-приложение",
+      "fork": true,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/FireLamp-Portable",
+      "latestUrl": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/android-v1.1.5",
+      "latest": {
+        "tag": "android-v1.1.5",
+        "name": "FireLamp Android 1.1.5",
+        "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/android-v1.1.5",
+        "date": "2026-12-15T10:37:24Z",
+        "assets": [
+          {
+            "name": "FireLamp-1.1.5.apk",
+            "size": 66157,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/android-v1.1.5/FireLamp-1.1.5.apk"
+          },
+          {
+            "name": "FireLamp-Android-1.1.5-source.zip",
+            "size": 42928,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/android-v1.1.5/FireLamp-Android-1.1.5-source.zip"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-15T10:37:24Z"
     },
     {
       "id": "GitShelf",
@@ -1938,36 +2294,31 @@
       "url": "https://github.com/jeronimo701/EvaDocs",
       "latestUrl": "https://github.com/jeronimo701/EvaDocs/releases/latest",
       "latest": {
-        "tag": "v1.1.0",
-        "name": "EvaDocs 1.1.0",
-        "url": "https://github.com/jeronimo701/EvaDocs/releases/tag/v1.1.0",
-        "date": "2026-12-04T11:28:27Z",
+        "tag": "v1.1.2",
+        "name": "EvaDocs 1.1.2",
+        "url": "https://github.com/jeronimo701/EvaDocs/releases/tag/v1.1.2",
+        "date": "2026-12-12T15:29:45Z",
         "assets": [
           {
-            "name": "EvaDocs-1.1.0-source.zip",
-            "size": 3131285,
-            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.0/EvaDocs-1.1.0-source.zip"
+            "name": "EvaDocs-1.1.2-sources.zip",
+            "size": 4219987,
+            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.2/EvaDocs-1.1.2-sources.zip"
           },
           {
-            "name": "EvaDocs-1.1.0.apk",
-            "size": 4294389,
-            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.0/EvaDocs-1.1.0.apk"
+            "name": "EvaDocs-1.1.2.apk",
+            "size": 4538527,
+            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.2/EvaDocs-1.1.2.apk"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 177,
-            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.0/SHA256SUMS.txt"
-          },
-          {
-            "name": "VALIDATION.json",
-            "size": 844,
-            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.0/VALIDATION.json"
+            "size": 178,
+            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.2/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-04T11:28:27Z"
+      "updated": "2026-12-12T15:29:45Z"
     },
     {
       "id": "EvaShadow",
@@ -1989,41 +2340,31 @@
       "url": "https://github.com/jeronimo701/EvaShadow",
       "latestUrl": "https://github.com/jeronimo701/EvaShadow/releases/latest",
       "latest": {
-        "tag": "v0.3.15",
-        "name": "Тень Евы 0.3.15",
-        "url": "https://github.com/jeronimo701/EvaShadow/releases/tag/v0.3.15",
-        "date": "2026-12-07T06:28:57Z",
+        "tag": "v2.0.9",
+        "name": "Тень Евы 2.0.9",
+        "url": "https://github.com/jeronimo701/EvaShadow/releases/tag/v2.0.9",
+        "date": "2026-12-12T13:06:37Z",
         "assets": [
           {
-            "name": "EvaShadow-0.3.15-GigaAM-v4.apk",
-            "size": 188369240,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/EvaShadow-0.3.15-GigaAM-v4.apk"
+            "name": "EvaShadow-2.0.9-sources.zip",
+            "size": 55677687,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.9/EvaShadow-2.0.9-sources.zip"
           },
           {
-            "name": "EvaShadow-0.3.15-sources.zip",
-            "size": 44834420,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/EvaShadow-0.3.15-sources.zip"
-          },
-          {
-            "name": "EvaShadow-0.3.15.apk",
-            "size": 28673999,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/EvaShadow-0.3.15.apk"
-          },
-          {
-            "name": "GigaAM-v4-LICENSE.txt",
-            "size": 1082,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/GigaAM-v4-LICENSE.txt"
+            "name": "EvaShadow-2.0.9.apk",
+            "size": 38893158,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.9/EvaShadow-2.0.9.apk"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 371,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/SHA256SUMS.txt"
+            "size": 180,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.9/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-07T06:28:57Z"
+      "updated": "2026-12-12T13:06:37Z"
     },
     {
       "id": "rutracker-switch-tags",

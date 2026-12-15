@@ -50,6 +50,9 @@ def main():
         releases=api(f'repos/{OWNER}/{name}/releases?per_page=30')
         stable=sorted([x for x in releases if not x['draft'] and not x['prerelease']], key=lambda x:x['published_at'] or '', reverse=True)
         latest=api(f'repos/{OWNER}/{name}/releases/latest',optional=True)
+        if config.get('releaseTag'):
+            latest=next((r for r in stable if r['tag_name']==config['releaseTag']),None)
+            if latest is None:raise RuntimeError(f"Published stable release not found: {name} {config['releaseTag']}")
         previews=sorted([x for x in releases if not x['draft'] and x['prerelease']], key=lambda x:x['published_at'] or '', reverse=True)
         preview=previews[0] if not latest and previews else None
         assert not latest or (not latest['draft'] and not latest['prerelease'])
@@ -61,10 +64,16 @@ def main():
         # Separate OS releases can live in the same repository (e.g. KomandDok).
         if len(platforms)>1:
             for platform in platforms:
-                match=next((x for x in stable if any(matches_platform_asset(a['name'], platform) for a in x['assets'])),None)
+                match=next((x for x in stable+previews if any(matches_platform_asset(a['name'], platform) for a in x['assets'])),None)
                 if match:channels.append({'platform':platform,'url':match['html_url'],'tag':match['tag_name']})
         result = {'id':name,'title':config.get('title',name),'description':config.get('description') or repo.get('description') or 'Исходники и документация проекта.','platforms':platforms,'collections':config.get('collections',platforms),'category':config.get('category','Другое'),'icon':config.get('icon','terminal'),'color':config.get('color','blue'),'order':config.get('order',100),'note':config.get('note',''),'fork':repo['fork'],'archived':repo['archived'],'url':repo['html_url'],'latestUrl':repo['html_url']+'/releases/latest' if latest else None,'latest':release_view(latest),'preview':release_view(preview),'channels':channels,'updated':latest['published_at'] if latest else repo['pushed_at']}
         cards=[result]
+        if latest and config.get('releaseTag'):result['latestUrl']=latest['html_url']
+        for override in config.get('releaseCards',[]):
+            release=next((r for r in releases if r['tag_name']==override['tag'] and not r['draft']),None)
+            if release is None:raise RuntimeError(f"Published release not found: {name} {override['tag']}")
+            is_preview=release['prerelease']
+            cards.append({**result,**{k:v for k,v in override.items() if k!='tag'},'latest':None if is_preview else release_view(release),'latestUrl':None if is_preview else release['html_url'],'preview':release_view(release) if is_preview else None,'channels':[],'updated':release['published_at']})
         for override in config.get('previewCards',[]):
             release=next((r for r in releases if r['tag_name']==override['tag'] and not r['draft'] and r['prerelease']),None)
             if release is None:

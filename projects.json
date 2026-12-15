@@ -263,6 +263,12 @@
     "note": "Android-проектор · калибровка стен и пола · веб-пульт"
   },
   "FireLamp-Portable": {
+    "releaseTag": "v3.2.0-esp8266-cumulative.1",
+    "releaseCards": [
+      {"id":"FireLamp-S2-381","tag":"s2mini-3.8.1-portable-1","title":"FireLamp · S2 Mini 3.8.1","platforms":["windows"],"collections":["windows"],"order":26.1,"note":"Полный комплект для ESP32-S2 · не для ESP8266"},
+      {"id":"FireLamp-S2-42","tag":"s2mini-4.2-portable-1","title":"FireLamp · S2 Mini 4.2","platforms":["windows"],"collections":["windows"],"order":26.2,"note":"Полный комплект для ESP32-S2 · не для ESP8266"},
+      {"id":"FireLamp-Android","tag":"android-v1.1.5","title":"FireLamp · Android","platforms":["android"],"collections":["android"],"order":26.3,"note":"Пульт лампы · отдельное Android-приложение"}
+    ],
     "title": "FireLamp Portable",
     "platforms": [
       "windows"
@@ -271,7 +277,7 @@
     "color": "orange",
     "category": "Лампы и ESP8266 / ESP32",
     "order": 26,
-    "note": "ESP8266 3.2.0 · S2 Mini 3.8.1 / 4.2. Выбор комплекта — на главной странице репозитория."
+    "note": "Накладка ESP8266 3.2.0 от 15 декабря · применяется поверх полного базового комплекта. S2 Mini и Android — отдельные карточки."
   },
   "GitShelf": {
     "title": "GitShelf",
@@ -421,5 +427,27 @@
     "order": 0.8,
     "description": "Каталог и загрузчик общих офлайн-моделей речи и текста для совместимых приложений Евы.",
     "note": "Модели загружаются отдельно · для Тени, Памяти и Лапок"
+  },
+  "Eva-to-Drive": {
+    "title":"Eva to Drive",
+    "platforms":["windows","android"],
+    "collections":["windows","android"],
+    "category":"Файлы и хранение",
+    "icon":"folder",
+    "color":"blue",
+    "order":7.1,
+    "description":"Личный Telegram-диск на Windows и доступ к тому же диску через EvaFiles на Android. Общий индекс, файлы по запросу.",
+    "note":"Тестовые модификации · Windows и Android скачиваются отдельно · авторство оригинальных компонентов сохранено"
+  },
+  "EvaBooksTransfer": {
+    "title":"Полка от Евы",
+    "platforms":["android"],
+    "collections":["android"],
+    "category":"Книги и чтение",
+    "icon":"document",
+    "color":"green",
+    "order":7.2,
+    "description":"Книги на XTEINK по Wi-Fi, каталоги OPDS и подготовка карты памяти на читалке или в ZIP.",
+    "note":"Предварительная Android-сборка · APK и исходники в релизе"
   }
 }

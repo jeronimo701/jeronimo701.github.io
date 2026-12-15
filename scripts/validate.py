@@ -18,7 +18,7 @@ def main():
         assert all(x in ['windows','android','scripts','switch','other'] for x in p.get('collections',p['platforms']))
         safe_url(p['url'])
         if p['latest']:
-            assert p['latestUrl']==p['url']+'/releases/latest'
+            assert p['latestUrl'] in (p['url']+'/releases/latest',p['latest']['url'])
             safe_url(p['latest']['url'])
             for asset in p['latest']['assets']:
                 safe_url(asset['url']);assert asset['size']>=0
