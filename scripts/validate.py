@@ -13,6 +13,8 @@ def main():
         assert u.scheme=='https' and u.netloc=='github.com' and u.path.startswith('/jeronimo701/'),value
     for p in data['projects']:
         assert p['title'] and p['description'] and p['platforms']
+        assert isinstance(p.get('shelves',[]),list)
+        assert all(s in {'notes','maps','media','tools','home'} for s in p.get('shelves',[]))
         assert p['id']!='jeronimo701.github.io'
         assert all(x in ['windows','android','scripts','switch','other'] for x in p['platforms'])
         assert all(x in ['windows','android','scripts','switch','other'] for x in p.get('collections',p['platforms']))

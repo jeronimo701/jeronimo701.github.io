@@ -1,5 +1,6 @@
 {
   "mpv-neon": {
+    "shelves": ["media"],
     "title": "Neon Player · Windows",
     "platforms": [
       "windows"
@@ -10,6 +11,7 @@
     "order": 2
   },
   "NeonPlayer-Android": {
+    "shelves": ["media"],
     "title": "Neon Player · Android",
     "platforms": [
       "android"
@@ -21,6 +23,7 @@
     "note": "Full на mpv · Lite 0.6.0 завершена · Full APK: Android 9+"
   },
   "KomandDok": {
+    "shelves": ["tools"],
     "title": "КомандДок",
     "platforms": [
       "windows",
@@ -32,6 +35,7 @@
     "order": 3
   },
   "UPScanner": {
+    "shelves": ["tools"],
     "title": "UPScanner",
     "platforms": [
       "windows",
@@ -43,6 +47,7 @@
     "order": 4
   },
   "ConferenceDirector": {
+    "shelves": ["media"],
     "title": "ConferenceDirector",
     "platforms": [
       "windows"
@@ -53,6 +58,7 @@
     "order": 5
   },
   "Boris": {
+    "shelves": ["home"],
     "title": "Борис",
     "platforms": [
       "android"
@@ -63,6 +69,7 @@
     "order": 6
   },
   "AcronisImageTool": {
+    "shelves": ["tools"],
     "title": "Acronis Image Tool",
     "platforms": [
       "windows"
@@ -73,6 +80,7 @@
     "order": 7
   },
   "AndroidArtifactsCleaner": {
+    "shelves": ["tools"],
     "title": "Android Artifacts Cleaner",
     "platforms": [
       "windows"
@@ -83,6 +91,7 @@
     "order": 8
   },
   "OkdeskAndroid": {
+    "shelves": ["tools"],
     "title": "Okdesk Mobile",
     "platforms": [
       "android"
@@ -93,6 +102,7 @@
     "order": 9
   },
   "OkdeskAssistant": {
+    "shelves": ["tools"],
     "title": "Okdesk Assistant",
     "platforms": [
       "android"
@@ -178,6 +188,7 @@
     "note": "Работает на Windows · заставки для Switch"
   },
   "GlowSyncNext": {
+    "shelves": ["home"],
     "title": "GlowSync Next",
     "platforms": [
       "windows"
@@ -188,6 +199,7 @@
     "order": 18
   },
   "beam-windows-tool": {
+    "shelves": ["home"],
     "title": "Beam Windows Tool",
     "platforms": [
       "windows"
@@ -198,6 +210,7 @@
     "order": 19
   },
   "NeonTorr": {
+    "shelves": ["media"],
     "title": "NeonTorr",
     "platforms": [
       "android"
@@ -209,6 +222,7 @@
     "note": "Встроенный TorrServer · Android 9+ для этих сборок"
   },
   "JacRed-Android": {
+    "shelves": ["media"],
     "title": "JacRed для Android",
     "platforms": [
       "android"
@@ -220,6 +234,7 @@
     "note": "Android-клиент jac.red · передача в плеер"
   },
   "Adaptive-TV-Launcher": {
+    "shelves": ["media"],
     "title": "Adaptive TV Launcher",
     "platforms": [
       "android"
@@ -230,6 +245,7 @@
     "order": 22
   },
   "SpeechBlocker": {
+    "shelves": ["media"],
     "title": "Speech Blocker",
     "platforms": [
       "android"
@@ -241,6 +257,7 @@
     "note": "Офлайн · без микрофона"
   },
   "APK-Catalog": {
+    "shelves": ["tools"],
     "title": "APK Каталог",
     "platforms": [
       "android"
@@ -252,6 +269,7 @@
     "note": "JSON-каталоги · выбор и фоновая загрузка APK"
   },
   "Ugol": {
+    "shelves": ["home"],
     "title": "Угол",
     "platforms": [
       "android"
@@ -263,6 +281,7 @@
     "note": "Android-проектор · калибровка стен и пола · веб-пульт"
   },
   "FireLamp-Portable": {
+    "shelves": ["home"],
     "releaseTag": "v3.2.0-esp8266-cumulative.1",
     "releaseCards": [
       {"id":"FireLamp-S2-381","tag":"s2mini-3.8.1-portable-1","title":"FireLamp · S2 Mini 3.8.1","platforms":["windows"],"collections":["windows"],"order":26.1,"note":"Полный комплект для ESP32-S2 · не для ESP8266"},
@@ -280,6 +299,7 @@
     "note": "Накладка ESP8266 3.2.0 от 15 декабря · применяется поверх полного базового комплекта. S2 Mini и Android — отдельные карточки."
   },
   "GitShelf": {
+    "shelves": ["tools"],
     "title": "GitShelf",
     "platforms": [
       "windows"
@@ -291,6 +311,7 @@
     "note": "Web 0.3.0 и Classic 0.2.0 · переносимая библиотека релизов GitHub"
   },
   "ShadeRoutes": {
+    "shelves": ["maps"],
     "title": "ShadeRoutes · Маршруты по тени",
     "platforms": [
       "android"
@@ -302,6 +323,7 @@
     "note": "Canvas и MapLibre GL · офлайн-поиск и расчётная тень · Android 8+"
   },
   "EvaFiles": {
+    "shelves": ["tools"],
     "title": "EvaFiles",
     "platforms": [
       "android"
@@ -313,6 +335,7 @@
     "note": "Две панели · SMB/SFTP/FTP · складной экран · Android 8+"
   },
   "EvaDocs": {
+    "shelves": ["tools"],
     "title": "EvaDocs",
     "platforms": [
       "android"
@@ -324,6 +347,7 @@
     "note": "PDF, DOCX, XLSX, текст и картинки · офлайн · Android 8+"
   },
   "EvaShadow": {
+    "shelves": ["notes"],
     "title": "Тень Евы 1.x",
     "platforms": [
       "android"
@@ -346,6 +370,7 @@
     ]
   },
   "MemoryOfShadow": {
+    "shelves": ["notes"],
     "title": "Память Тени",
     "platforms": [
       "android"
@@ -369,6 +394,7 @@
     "note": "Цветные метки · свои правила и скрытие тем · автообновление через GitHub"
   },
   "na-rayone-rooms": {
+    "shelves": ["maps"],
     "title": "На районе",
     "platforms": [
       "android"
@@ -381,6 +407,7 @@
     "note": "Android и веб-версия · шесть тем · кэш просмотренных областей карты"
   },
   "MultiToolHub-Engineers": {
+    "shelves": ["tools"],
     "title": "MultiTool Hub Engineers",
     "platforms": [
       "windows"
@@ -393,6 +420,7 @@
     "note": "Windows x64 · portable и установщик · Python уже в комплекте"
   },
   "LapkiEva": {
+    "shelves": ["notes"],
     "title": "Лапки Евы",
     "platforms": [
       "android"
@@ -405,6 +433,7 @@
     "note": "Android 12+ · ARM64 · диктовка с загруженной моделью"
   },
   "EvaDay": {
+    "shelves": ["tools"],
     "title": "День Евы",
     "platforms": [
       "android"
@@ -417,6 +446,7 @@
     "note": "Android 8+ · тестовая сборка · правила будильников 2026/27"
   },
   "EvaBag": {
+    "shelves": ["notes"],
     "title": "Мешочек Евы",
     "platforms": [
       "android"
@@ -429,6 +459,7 @@
     "note": "Модели загружаются отдельно · для Тени, Памяти и Лапок"
   },
   "Eva-to-Drive": {
+    "shelves": ["tools"],
     "title":"Eva to Drive",
     "platforms":["windows","android"],
     "collections":["windows","android"],
@@ -440,6 +471,7 @@
     "note":"Тестовые модификации · Windows и Android скачиваются отдельно · авторство оригинальных компонентов сохранено"
   },
   "EvaBooksTransfer": {
+    "shelves": ["tools"],
     "title":"Полка от Евы",
     "platforms":["android"],
     "collections":["android"],

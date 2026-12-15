@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-15T21:22:08.414726+00:00",
+  "generatedAt": "2026-12-15T21:34:59.176414+00:00",
   "projects": [
     {
       "id": "EvaShadow2",
@@ -11,6 +11,9 @@
       ],
       "collections": [
         "android"
+      ],
+      "shelves": [
+        "notes"
       ],
       "category": "Голос и заметки",
       "icon": "wave",
@@ -73,6 +76,9 @@
       "collections": [
         "android"
       ],
+      "shelves": [
+        "notes"
+      ],
       "category": "Голос и заметки",
       "icon": "document",
       "color": "purple",
@@ -118,6 +124,9 @@
       ],
       "collections": [
         "android"
+      ],
+      "shelves": [
+        "notes"
       ],
       "category": "Голос и заметки",
       "icon": "sliders",
@@ -165,6 +174,9 @@
       "collections": [
         "android"
       ],
+      "shelves": [
+        "notes"
+      ],
       "category": "Голос и заметки",
       "icon": "folder",
       "color": "green",
@@ -211,6 +223,9 @@
       "collections": [
         "android"
       ],
+      "shelves": [
+        "tools"
+      ],
       "category": "Работа",
       "icon": "document",
       "color": "orange",
@@ -256,6 +271,9 @@
       ],
       "collections": [
         "android"
+      ],
+      "shelves": [
+        "media"
       ],
       "category": "Медиа",
       "icon": "play",
@@ -348,6 +366,9 @@
       "collections": [
         "windows"
       ],
+      "shelves": [
+        "media"
+      ],
       "category": "Медиа",
       "icon": "play",
       "color": "orange",
@@ -421,6 +442,9 @@
         "windows",
         "android"
       ],
+      "shelves": [
+        "tools"
+      ],
       "category": "Работа",
       "icon": "document",
       "color": "blue",
@@ -474,6 +498,9 @@
       "collections": [
         "windows",
         "android"
+      ],
+      "shelves": [
+        "tools"
       ],
       "category": "Работа",
       "icon": "scan",
@@ -532,6 +559,9 @@
       "collections": [
         "windows"
       ],
+      "shelves": [
+        "media"
+      ],
       "category": "Медиа",
       "icon": "sliders",
       "color": "purple",
@@ -587,6 +617,9 @@
       ],
       "collections": [
         "android"
+      ],
+      "shelves": [
+        "home"
       ],
       "category": "Умный дом",
       "icon": "robot",
@@ -659,6 +692,9 @@
       "collections": [
         "windows"
       ],
+      "shelves": [
+        "tools"
+      ],
       "category": "Утилиты",
       "icon": "drive",
       "color": "blue",
@@ -701,6 +737,9 @@
       "collections": [
         "windows",
         "android"
+      ],
+      "shelves": [
+        "tools"
       ],
       "category": "Файлы и хранение",
       "icon": "folder",
@@ -754,6 +793,9 @@
       "collections": [
         "android"
       ],
+      "shelves": [
+        "tools"
+      ],
       "category": "Книги и чтение",
       "icon": "document",
       "color": "green",
@@ -799,6 +841,9 @@
       ],
       "collections": [
         "windows"
+      ],
+      "shelves": [
+        "tools"
       ],
       "category": "Утилиты",
       "icon": "clean",
@@ -855,6 +900,9 @@
       ],
       "collections": [
         "android"
+      ],
+      "shelves": [
+        "tools"
       ],
       "category": "Работа",
       "icon": "phone",
@@ -927,6 +975,9 @@
       "collections": [
         "android"
       ],
+      "shelves": [
+        "tools"
+      ],
       "category": "Работа",
       "icon": "spark",
       "color": "purple",
@@ -988,6 +1039,7 @@
       "collections": [
         "scripts"
       ],
+      "shelves": [],
       "category": "Tampermonkey",
       "icon": "message",
       "color": "purple",
@@ -1034,6 +1086,7 @@
       "collections": [
         "scripts"
       ],
+      "shelves": [],
       "category": "Tampermonkey",
       "icon": "folder",
       "color": "blue",
@@ -1080,6 +1133,7 @@
       "collections": [
         "scripts"
       ],
+      "shelves": [],
       "category": "Tampermonkey",
       "icon": "grid",
       "color": "green",
@@ -1121,6 +1175,7 @@
       "collections": [
         "scripts"
       ],
+      "shelves": [],
       "category": "Tampermonkey",
       "icon": "link",
       "color": "orange",
@@ -1162,6 +1217,7 @@
       "collections": [
         "switch"
       ],
+      "shelves": [],
       "category": "Nintendo Switch",
       "icon": "game",
       "color": "orange",
@@ -1243,6 +1299,7 @@
       "collections": [
         "switch"
       ],
+      "shelves": [],
       "category": "Nintendo Switch",
       "icon": "layers",
       "color": "purple",
@@ -1305,6 +1362,7 @@
         "windows",
         "switch"
       ],
+      "shelves": [],
       "category": "Nintendo Switch",
       "icon": "image",
       "color": "purple",
@@ -1391,6 +1449,9 @@
       "collections": [
         "windows"
       ],
+      "shelves": [
+        "home"
+      ],
       "category": "Умный дом",
       "icon": "sun",
       "color": "green",
@@ -1447,6 +1508,9 @@
       "collections": [
         "windows"
       ],
+      "shelves": [
+        "home"
+      ],
       "category": "Утилиты",
       "icon": "terminal",
       "color": "blue",
@@ -1470,6 +1534,9 @@
       ],
       "collections": [
         "android"
+      ],
+      "shelves": [
+        "media"
       ],
       "category": "Медиа",
       "icon": "play",
@@ -1562,6 +1629,9 @@
       "collections": [
         "android"
       ],
+      "shelves": [
+        "media"
+      ],
       "category": "Поиск и медиа",
       "icon": "magnet",
       "color": "purple",
@@ -1607,6 +1677,9 @@
       ],
       "collections": [
         "android"
+      ],
+      "shelves": [
+        "media"
       ],
       "category": "Android TV",
       "icon": "tv",
@@ -1678,6 +1751,9 @@
       ],
       "collections": [
         "android"
+      ],
+      "shelves": [
+        "media"
       ],
       "category": "Звук и концентрация",
       "icon": "wave",
@@ -1770,6 +1846,9 @@
       "collections": [
         "android"
       ],
+      "shelves": [
+        "tools"
+      ],
       "category": "Утилиты Android",
       "icon": "folder",
       "color": "green",
@@ -1840,6 +1919,9 @@
       ],
       "collections": [
         "android"
+      ],
+      "shelves": [
+        "home"
       ],
       "category": "Проекторы и сцены",
       "icon": "layers",
@@ -1917,6 +1999,9 @@
       "collections": [
         "windows"
       ],
+      "shelves": [
+        "home"
+      ],
       "category": "Лампы и ESP8266 / ESP32",
       "icon": "grid",
       "color": "orange",
@@ -1952,6 +2037,9 @@
       ],
       "collections": [
         "windows"
+      ],
+      "shelves": [
+        "home"
       ],
       "category": "Лампы и ESP8266 / ESP32",
       "icon": "grid",
@@ -2019,6 +2107,9 @@
       "collections": [
         "windows"
       ],
+      "shelves": [
+        "home"
+      ],
       "category": "Лампы и ESP8266 / ESP32",
       "icon": "grid",
       "color": "orange",
@@ -2085,6 +2176,9 @@
       "collections": [
         "android"
       ],
+      "shelves": [
+        "home"
+      ],
       "category": "Лампы и ESP8266 / ESP32",
       "icon": "grid",
       "color": "orange",
@@ -2125,6 +2219,9 @@
       ],
       "collections": [
         "windows"
+      ],
+      "shelves": [
+        "tools"
       ],
       "category": "Утилиты Windows",
       "icon": "folder",
@@ -2176,6 +2273,9 @@
       ],
       "collections": [
         "android"
+      ],
+      "shelves": [
+        "maps"
       ],
       "category": "Карты и навигация",
       "icon": "layers",
@@ -2233,6 +2333,9 @@
       "collections": [
         "android"
       ],
+      "shelves": [
+        "tools"
+      ],
       "category": "Файлы и документы",
       "icon": "folder",
       "color": "purple",
@@ -2284,6 +2387,9 @@
       "collections": [
         "android"
       ],
+      "shelves": [
+        "tools"
+      ],
       "category": "Файлы и документы",
       "icon": "document",
       "color": "purple",
@@ -2329,6 +2435,9 @@
       ],
       "collections": [
         "android"
+      ],
+      "shelves": [
+        "notes"
       ],
       "category": "Голос и заметки",
       "icon": "wave",
@@ -2376,6 +2485,7 @@
       "collections": [
         "scripts"
       ],
+      "shelves": [],
       "category": "Tampermonkey",
       "icon": "sliders",
       "color": "purple",
@@ -2417,6 +2527,9 @@
       "collections": [
         "android"
       ],
+      "shelves": [
+        "maps"
+      ],
       "category": "Поручения и команды",
       "icon": "layers",
       "color": "green",
@@ -2457,6 +2570,9 @@
       ],
       "collections": [
         "windows"
+      ],
+      "shelves": [
+        "tools"
       ],
       "category": "Сервисные инструменты",
       "icon": "sliders",
@@ -2514,6 +2630,7 @@
       "collections": [
         "other"
       ],
+      "shelves": [],
       "category": "Другое",
       "icon": "terminal",
       "color": "blue",

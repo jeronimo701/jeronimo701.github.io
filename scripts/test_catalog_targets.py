@@ -23,6 +23,15 @@ class TargetTests(unittest.TestCase):
         release=card['latest'] or card['preview']
         self.assertTrue(any(a['name'].endswith('.apk') for a in release['assets']))
 
+    def test_explicit_shelves_cover_new_projects(self):
+        for key in ('Eva-to-Drive','EvaBooksTransfer','EvaFiles','EvaDocs'):
+            self.assertIn('tools',self.cards[key]['shelves'])
+        for key in ('Boris','GlowSyncNext','Ugol','beam-windows-tool','FireLamp-Portable','FireLamp-S2-381','FireLamp-S2-42','FireLamp-Android'):
+            self.assertIn('home',self.cards[key]['shelves'])
+        self.assertIn('notes',self.cards['EvaShadow2']['shelves'])
+        for shelf in ('notes','maps','media','tools','home'):
+            self.assertTrue(any(shelf in c.get('shelves',[]) for c in self.cards.values()))
+
     def test_firelamp_versions_are_not_mixed(self):
         card=self.cards['FireLamp-Portable']
         self.assertEqual(card['latest']['tag'],'v3.2.0-esp8266-cumulative.1')
