@@ -282,7 +282,7 @@
   },
   "FireLamp-Portable": {
     "shelves": ["home"],
-    "releaseTag": "v3.2.0-esp8266-cumulative.1",
+    "releaseTag": "v3.2.0-esp8266-events-ui-v4",
     "releaseCards": [
       {"id":"FireLamp-S2-381","tag":"s2mini-3.8.1-portable-1","title":"FireLamp · S2 Mini 3.8.1","platforms":["windows"],"collections":["windows"],"order":26.1,"note":"Полный комплект для ESP32-S2 · не для ESP8266"},
       {"id":"FireLamp-S2-42","tag":"s2mini-4.2-portable-1","title":"FireLamp · S2 Mini 4.2","platforms":["windows"],"collections":["windows"],"order":26.2,"note":"Полный комплект для ESP32-S2 · не для ESP8266"},
@@ -296,7 +296,7 @@
     "color": "orange",
     "category": "Лампы и ESP8266 / ESP32",
     "order": 26,
-    "note": "Накладка ESP8266 3.2.0 от 15 декабря · применяется поверх полного базового комплекта. S2 Mini и Android — отдельные карточки."
+    "note": "Обновление событий v4: DEMO после OFF, пропуск :00 и защита от повторов в минуте. Только совместимая база ESP8266 3.2.0 — см. инструкцию релиза. Не полный комплект; S2 Mini и Android — отдельно."
   },
   "GitShelf": {
     "shelves": ["tools"],

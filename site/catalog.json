@@ -1,6 +1,6 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-15T21:34:59.176414+00:00",
+  "generatedAt": "2026-12-17T17:10:31.389728+00:00",
   "projects": [
     {
       "id": "EvaShadow2",
@@ -138,31 +138,36 @@
       "url": "https://github.com/jeronimo701/LapkiEva",
       "latestUrl": "https://github.com/jeronimo701/LapkiEva/releases/latest",
       "latest": {
-        "tag": "v1.1.11",
-        "name": "Лапки Евы 1.1.11",
-        "url": "https://github.com/jeronimo701/LapkiEva/releases/tag/v1.1.11",
-        "date": "2026-12-14T04:11:29Z",
+        "tag": "v1.1.12",
+        "name": "Лапки Евы 1.1.12",
+        "url": "https://github.com/jeronimo701/LapkiEva/releases/tag/v1.1.12",
+        "date": "2026-12-16T08:15:53Z",
         "assets": [
           {
-            "name": "LapkiEva-1.1.11-arm64-v8a.apk",
+            "name": "LapkiEva-1.1.12-arm64-v8a.apk",
             "size": 131144836,
-            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.11/LapkiEva-1.1.11-arm64-v8a.apk"
+            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.12/LapkiEva-1.1.12-arm64-v8a.apk"
           },
           {
-            "name": "LapkiEva-1.1.11-sources.zip",
-            "size": 98545200,
-            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.11/LapkiEva-1.1.11-sources.zip"
+            "name": "LapkiEva-1.1.12-sources.zip",
+            "size": 98516939,
+            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.12/LapkiEva-1.1.12-sources.zip"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 192,
-            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.11/SHA256SUMS.txt"
+            "size": 280,
+            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.12/SHA256SUMS.txt"
+          },
+          {
+            "name": "SOURCE-MANIFEST.json",
+            "size": 80662,
+            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.12/SOURCE-MANIFEST.json"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-14T04:11:29Z"
+      "updated": "2026-12-16T08:15:53Z"
     },
     {
       "id": "EvaBag",
@@ -187,31 +192,36 @@
       "url": "https://github.com/jeronimo701/EvaBag",
       "latestUrl": "https://github.com/jeronimo701/EvaBag/releases/latest",
       "latest": {
-        "tag": "v1.0.3",
-        "name": "Мешочек Евы 1.0.3",
-        "url": "https://github.com/jeronimo701/EvaBag/releases/tag/v1.0.3",
-        "date": "2026-12-12T13:01:58Z",
+        "tag": "v1.0.8",
+        "name": "Мешочек Евы 1.0.8",
+        "url": "https://github.com/jeronimo701/EvaBag/releases/tag/v1.0.8",
+        "date": "2026-12-17T08:26:13Z",
         "assets": [
           {
-            "name": "EvaBag-1.0.3-sources.zip",
-            "size": 3813202,
-            "url": "https://github.com/jeronimo701/EvaBag/releases/download/v1.0.3/EvaBag-1.0.3-sources.zip"
+            "name": "EvaBag-1.0.8-sources.zip",
+            "size": 3828054,
+            "url": "https://github.com/jeronimo701/EvaBag/releases/download/v1.0.8/EvaBag-1.0.8-sources.zip"
           },
           {
-            "name": "EvaBag-1.0.3.apk",
-            "size": 3253097,
-            "url": "https://github.com/jeronimo701/EvaBag/releases/download/v1.0.3/EvaBag-1.0.3.apk"
+            "name": "EvaBag-1.0.8.apk",
+            "size": 3289961,
+            "url": "https://github.com/jeronimo701/EvaBag/releases/download/v1.0.8/EvaBag-1.0.8.apk"
+          },
+          {
+            "name": "ROADMAP-EvaBag-1.0.8.md",
+            "size": 1318,
+            "url": "https://github.com/jeronimo701/EvaBag/releases/download/v1.0.8/ROADMAP-EvaBag-1.0.8.md"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 174,
-            "url": "https://github.com/jeronimo701/EvaBag/releases/download/v1.0.3/SHA256SUMS.txt"
+            "size": 267,
+            "url": "https://github.com/jeronimo701/EvaBag/releases/download/v1.0.8/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-12T13:01:58Z"
+      "updated": "2026-12-17T08:26:13Z"
     },
     {
       "id": "EvaDay",
@@ -236,31 +246,31 @@
       "url": "https://github.com/jeronimo701/EvaDay",
       "latestUrl": "https://github.com/jeronimo701/EvaDay/releases/latest",
       "latest": {
-        "tag": "v0.1.12",
-        "name": "День Евы 0.1.12",
-        "url": "https://github.com/jeronimo701/EvaDay/releases/tag/v0.1.12",
-        "date": "2026-12-14T04:28:10Z",
+        "tag": "v0.1.27",
+        "name": "День Евы 0.1.27",
+        "url": "https://github.com/jeronimo701/EvaDay/releases/tag/v0.1.27",
+        "date": "2026-12-17T14:27:28Z",
         "assets": [
           {
-            "name": "EvaDay-0.1.12-sources.zip",
-            "size": 550322,
-            "url": "https://github.com/jeronimo701/EvaDay/releases/download/v0.1.12/EvaDay-0.1.12-sources.zip"
+            "name": "EvaDay-0.1.27-sources.zip",
+            "size": 1667764,
+            "url": "https://github.com/jeronimo701/EvaDay/releases/download/v0.1.27/EvaDay-0.1.27-sources.zip"
           },
           {
-            "name": "EvaDay-0.1.12-test.apk",
-            "size": 652118,
-            "url": "https://github.com/jeronimo701/EvaDay/releases/download/v0.1.12/EvaDay-0.1.12-test.apk"
+            "name": "EvaDay-0.1.27.apk",
+            "size": 1669851,
+            "url": "https://github.com/jeronimo701/EvaDay/releases/download/v0.1.27/EvaDay-0.1.27.apk"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 183,
-            "url": "https://github.com/jeronimo701/EvaDay/releases/download/v0.1.12/SHA256SUMS.txt"
+            "size": 176,
+            "url": "https://github.com/jeronimo701/EvaDay/releases/download/v0.1.27/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-14T04:28:10Z"
+      "updated": "2026-12-17T14:27:28Z"
     },
     {
       "id": "NeonPlayer-Android",
@@ -781,7 +791,7 @@
           "tag": "android-v0.1.6-beta.1"
         }
       ],
-      "updated": "2026-12-15T20:01:02Z"
+      "updated": "2026-12-17T14:12:11Z"
     },
     {
       "id": "EvaBooksTransfer",
@@ -830,7 +840,7 @@
         ]
       },
       "channels": [],
-      "updated": "2026-12-15T14:18:58Z"
+      "updated": "2026-12-17T14:12:22Z"
     },
     {
       "id": "AndroidArtifactsCleaner",
@@ -1691,56 +1701,26 @@
       "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher",
       "latestUrl": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/latest",
       "latest": {
-        "tag": "v0.6.9",
-        "name": "Adaptive TV Launcher 0.6.9",
-        "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/tag/v0.6.9",
-        "date": "2026-12-02T10:46:12Z",
+        "tag": "v1.1.9",
+        "name": "Adaptive TV Launcher 1.1.9",
+        "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/tag/v1.1.9",
+        "date": "2026-12-17T08:19:56Z",
         "assets": [
           {
-            "name": "Adaptive-TV-Launcher-0.6.9-debug.apk",
-            "size": 1881594,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/Adaptive-TV-Launcher-0.6.9-debug.apk"
-          },
-          {
-            "name": "CHANGELOG.md",
-            "size": 2555,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/CHANGELOG.md"
-          },
-          {
-            "name": "LICENSE-SCOPE.md",
-            "size": 333,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/LICENSE-SCOPE.md"
-          },
-          {
-            "name": "LICENSE.txt",
-            "size": 10106,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/LICENSE.txt"
-          },
-          {
-            "name": "PUBLICATION-VALIDATION.md",
-            "size": 1003,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/PUBLICATION-VALIDATION.md"
-          },
-          {
-            "name": "README.md",
-            "size": 4890,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/README.md"
+            "name": "Adaptive-TV-Launcher-1.1.9.apk",
+            "size": 1815015,
+            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v1.1.9/Adaptive-TV-Launcher-1.1.9.apk"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 599,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/SHA256SUMS.txt"
-          },
-          {
-            "name": "THIRD-PARTY.md",
-            "size": 762,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v0.6.9/THIRD-PARTY.md"
+            "size": 97,
+            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v1.1.9/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-02T10:46:12Z"
+      "updated": "2026-12-17T08:19:56Z"
     },
     {
       "id": "SpeechBlocker",
@@ -2006,27 +1986,37 @@
       "icon": "grid",
       "color": "orange",
       "order": 26,
-      "note": "Накладка ESP8266 3.2.0 от 15 декабря · применяется поверх полного базового комплекта. S2 Mini и Android — отдельные карточки.",
+      "note": "Обновление событий v4: DEMO после OFF, пропуск :00 и защита от повторов в минуте. Только совместимая база ESP8266 3.2.0 — см. инструкцию релиза. Не полный комплект; S2 Mini и Android — отдельно.",
       "fork": true,
       "archived": false,
       "url": "https://github.com/jeronimo701/FireLamp-Portable",
-      "latestUrl": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/v3.2.0-esp8266-cumulative.1",
+      "latestUrl": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/v3.2.0-esp8266-events-ui-v4",
       "latest": {
-        "tag": "v3.2.0-esp8266-cumulative.1",
-        "name": "FireLamp 3.2.0 ESP8266 — единый патч",
-        "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/v3.2.0-esp8266-cumulative.1",
-        "date": "2026-12-15T18:04:35Z",
+        "tag": "v3.2.0-esp8266-events-ui-v4",
+        "name": "FireLamp 3.2.0 ESP8266 — события и DEMO, v4",
+        "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/v3.2.0-esp8266-events-ui-v4",
+        "date": "2026-12-17T17:10:17Z",
         "assets": [
           {
-            "name": "FireLamp-3.2.0-ESP8266-Cumulative-1215.zip",
-            "size": 285467,
-            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-esp8266-cumulative.1/FireLamp-3.2.0-ESP8266-Cumulative-1215.zip"
+            "name": "FireLamp-3.2.0-events-ui-update-1215.zip",
+            "size": 142248,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-esp8266-events-ui-v4/FireLamp-3.2.0-events-ui-update-1215.zip"
+          },
+          {
+            "name": "SHA256SUMS-events-v4.txt",
+            "size": 107,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-esp8266-events-ui-v4/SHA256SUMS-events-v4.txt"
+          },
+          {
+            "name": "verification.json",
+            "size": 571,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/v3.2.0-esp8266-events-ui-v4/verification.json"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-15T18:04:35Z"
+      "updated": "2026-12-17T17:10:17Z"
     },
     {
       "id": "FireLamp-S2-381",
@@ -2346,36 +2336,26 @@
       "url": "https://github.com/jeronimo701/EvaFiles",
       "latestUrl": "https://github.com/jeronimo701/EvaFiles/releases/latest",
       "latest": {
-        "tag": "v1.1.6",
-        "name": "EvaFiles 1.1.6",
-        "url": "https://github.com/jeronimo701/EvaFiles/releases/tag/v1.1.6",
-        "date": "2026-12-04T11:28:09Z",
+        "tag": "v1.1.22",
+        "name": "EvaFiles 1.1.22 · USB и уведомления",
+        "url": "https://github.com/jeronimo701/EvaFiles/releases/tag/v1.1.22",
+        "date": "2026-12-17T14:26:00Z",
         "assets": [
           {
-            "name": "EvaFiles-1.1.6-source.zip",
-            "size": 3155298,
-            "url": "https://github.com/jeronimo701/EvaFiles/releases/download/v1.1.6/EvaFiles-1.1.6-source.zip"
-          },
-          {
-            "name": "EvaFiles-1.1.6.apk",
-            "size": 14906407,
-            "url": "https://github.com/jeronimo701/EvaFiles/releases/download/v1.1.6/EvaFiles-1.1.6.apk"
+            "name": "EvaFiles-1.1.22.apk",
+            "size": 27317939,
+            "url": "https://github.com/jeronimo701/EvaFiles/releases/download/v1.1.22/EvaFiles-1.1.22.apk"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 179,
-            "url": "https://github.com/jeronimo701/EvaFiles/releases/download/v1.1.6/SHA256SUMS.txt"
-          },
-          {
-            "name": "VALIDATION.json",
-            "size": 848,
-            "url": "https://github.com/jeronimo701/EvaFiles/releases/download/v1.1.6/VALIDATION.json"
+            "size": 86,
+            "url": "https://github.com/jeronimo701/EvaFiles/releases/download/v1.1.22/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-04T11:28:09Z"
+      "updated": "2026-12-17T14:26:00Z"
     },
     {
       "id": "EvaDocs",
@@ -2400,31 +2380,26 @@
       "url": "https://github.com/jeronimo701/EvaDocs",
       "latestUrl": "https://github.com/jeronimo701/EvaDocs/releases/latest",
       "latest": {
-        "tag": "v1.1.2",
-        "name": "EvaDocs 1.1.2",
-        "url": "https://github.com/jeronimo701/EvaDocs/releases/tag/v1.1.2",
-        "date": "2026-12-12T15:29:45Z",
+        "tag": "v1.1.9",
+        "name": "Документы Евы 1.1.9",
+        "url": "https://github.com/jeronimo701/EvaDocs/releases/tag/v1.1.9",
+        "date": "2026-12-17T14:23:32Z",
         "assets": [
           {
-            "name": "EvaDocs-1.1.2-sources.zip",
-            "size": 4219987,
-            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.2/EvaDocs-1.1.2-sources.zip"
-          },
-          {
-            "name": "EvaDocs-1.1.2.apk",
-            "size": 4538527,
-            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.2/EvaDocs-1.1.2.apk"
+            "name": "EvaDocs-1.1.9.apk",
+            "size": 4649425,
+            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.9/EvaDocs-1.1.9.apk"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 178,
-            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.2/SHA256SUMS.txt"
+            "size": 84,
+            "url": "https://github.com/jeronimo701/EvaDocs/releases/download/v1.1.9/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-12T15:29:45Z"
+      "updated": "2026-12-17T14:23:32Z"
     },
     {
       "id": "EvaShadow",
@@ -2643,7 +2618,49 @@
       "latest": null,
       "preview": null,
       "channels": [],
-      "updated": "2026-12-08T10:15:22Z"
+      "updated": "2026-12-17T14:13:39Z"
+    },
+    {
+      "id": "ShadowDesk",
+      "title": "ShadowDesk",
+      "description": "Стол Тени: входящие и локальный поиск по смыслу на Android",
+      "platforms": [
+        "other"
+      ],
+      "collections": [
+        "other"
+      ],
+      "shelves": [],
+      "category": "Другое",
+      "icon": "terminal",
+      "color": "blue",
+      "order": 100,
+      "note": "",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/ShadowDesk",
+      "latestUrl": "https://github.com/jeronimo701/ShadowDesk/releases/latest",
+      "latest": {
+        "tag": "v0.3.5",
+        "name": "Стол Тени 0.3.5",
+        "url": "https://github.com/jeronimo701/ShadowDesk/releases/tag/v0.3.5",
+        "date": "2026-12-17T09:10:39Z",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 88,
+            "url": "https://github.com/jeronimo701/ShadowDesk/releases/download/v0.3.5/SHA256SUMS.txt"
+          },
+          {
+            "name": "ShadowDesk-0.3.5.apk",
+            "size": 20383245,
+            "url": "https://github.com/jeronimo701/ShadowDesk/releases/download/v0.3.5/ShadowDesk-0.3.5.apk"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-17T09:10:39Z"
     }
   ]
 }

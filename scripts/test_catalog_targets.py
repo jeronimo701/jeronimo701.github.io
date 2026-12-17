@@ -34,7 +34,7 @@ class TargetTests(unittest.TestCase):
 
     def test_firelamp_versions_are_not_mixed(self):
         card=self.cards['FireLamp-Portable']
-        self.assertEqual(card['latest']['tag'],'v3.2.0-esp8266-cumulative.1')
+        self.assertEqual(card['latest']['tag'],'v3.2.0-esp8266-events-ui-v4')
         self.assertEqual(card['latestUrl'],card['latest']['url'])
         for key,tag in [('FireLamp-S2-381','s2mini-3.8.1-portable-1'),('FireLamp-S2-42','s2mini-4.2-portable-1'),('FireLamp-Android','android-v1.1.5')]:
             self.assertEqual(self.cards[key]['latest']['tag'],tag)
