@@ -1,7 +1,9 @@
 {
   "mpv-neon": {
-    "shelves": ["media"],
-    "title": "Neon Player · Windows",
+    "shelves": [
+      "media"
+    ],
+    "title": "Неон · плеер для Windows",
     "platforms": [
       "windows"
     ],
@@ -11,8 +13,10 @@
     "order": 2
   },
   "NeonPlayer-Android": {
-    "shelves": ["media"],
-    "title": "Neon Player · Android",
+    "shelves": [
+      "media"
+    ],
+    "title": "Неон · плеер для Android",
     "platforms": [
       "android"
     ],
@@ -23,7 +27,9 @@
     "note": "Full на mpv · Lite 0.6.0 завершена · Full APK: Android 9+"
   },
   "KomandDok": {
-    "shelves": ["tools"],
+    "shelves": [
+      "tools"
+    ],
     "title": "КомандДок",
     "platforms": [
       "windows",
@@ -35,8 +41,10 @@
     "order": 3
   },
   "UPScanner": {
-    "shelves": ["tools"],
-    "title": "UPScanner",
+    "shelves": [
+      "tools"
+    ],
+    "title": "Сверка оборудования · UPScanner",
     "platforms": [
       "windows",
       "android"
@@ -47,8 +55,10 @@
     "order": 4
   },
   "ConferenceDirector": {
-    "shelves": ["media"],
-    "title": "ConferenceDirector",
+    "shelves": [
+      "media"
+    ],
+    "title": "Режиссёр конференций",
     "platforms": [
       "windows"
     ],
@@ -58,7 +68,9 @@
     "order": 5
   },
   "Boris": {
-    "shelves": ["home"],
+    "shelves": [
+      "home"
+    ],
     "title": "Борис",
     "platforms": [
       "android"
@@ -69,8 +81,10 @@
     "order": 6
   },
   "AcronisImageTool": {
-    "shelves": ["tools"],
-    "title": "Acronis Image Tool",
+    "shelves": [
+      "tools"
+    ],
+    "title": "Acronis · каталог образов",
     "platforms": [
       "windows"
     ],
@@ -80,8 +94,10 @@
     "order": 7
   },
   "AndroidArtifactsCleaner": {
-    "shelves": ["tools"],
-    "title": "Android Artifacts Cleaner",
+    "shelves": [
+      "tools"
+    ],
+    "title": "Очистка Android-артефактов",
     "platforms": [
       "windows"
     ],
@@ -91,8 +107,10 @@
     "order": 8
   },
   "OkdeskAndroid": {
-    "shelves": ["tools"],
-    "title": "Okdesk Mobile",
+    "shelves": [
+      "tools"
+    ],
+    "title": "Okdesk · мобильный клиент",
     "platforms": [
       "android"
     ],
@@ -102,8 +120,10 @@
     "order": 9
   },
   "OkdeskAssistant": {
-    "shelves": ["tools"],
-    "title": "Okdesk Assistant",
+    "shelves": [
+      "tools"
+    ],
+    "title": "Okdesk · помощник",
     "platforms": [
       "android"
     ],
@@ -123,7 +143,7 @@
     "order": 11
   },
   "Poscenter-file-catalog-plus": {
-    "title": "POScenter Files",
+    "title": "POScenter · файлы и загрузки",
     "platforms": [
       "scripts"
     ],
@@ -153,7 +173,7 @@
     "order": 14
   },
   "DuckDeck-hbmenu": {
-    "title": "DuckDeck hbmenu",
+    "title": "DuckDeck · меню Switch",
     "platforms": [
       "switch"
     ],
@@ -163,7 +183,7 @@
     "order": 15
   },
   "ultra-bootscreen-manager": {
-    "title": "Ultra Bootscreen Manager",
+    "title": "Заставки Switch · менеджер",
     "platforms": [
       "switch"
     ],
@@ -173,7 +193,7 @@
     "order": 16
   },
   "ultra-bootscreen-editor": {
-    "title": "Ultra Bootscreen Editor",
+    "title": "Заставки Switch · редактор для Windows",
     "platforms": [
       "windows"
     ],
@@ -188,8 +208,10 @@
     "note": "Работает на Windows · заставки для Switch"
   },
   "GlowSyncNext": {
-    "shelves": ["home"],
-    "title": "GlowSync Next",
+    "shelves": [
+      "home"
+    ],
+    "title": "Подсветка экрана · GlowSync",
     "platforms": [
       "windows"
     ],
@@ -199,8 +221,10 @@
     "order": 18
   },
   "beam-windows-tool": {
-    "shelves": ["home"],
-    "title": "Beam Windows Tool",
+    "shelves": [
+      "home"
+    ],
+    "title": "XREAL Beam · инструменты Windows",
     "platforms": [
       "windows"
     ],
@@ -210,8 +234,10 @@
     "order": 19
   },
   "NeonTorr": {
-    "shelves": ["media"],
-    "title": "NeonTorr",
+    "shelves": [
+      "media"
+    ],
+    "title": "НеонТорр · плеер с TorrServer",
     "platforms": [
       "android"
     ],
@@ -222,7 +248,9 @@
     "note": "Встроенный TorrServer · Android 9+ для этих сборок"
   },
   "JacRed-Android": {
-    "shelves": ["media"],
+    "shelves": [
+      "media"
+    ],
     "title": "JacRed для Android",
     "platforms": [
       "android"
@@ -234,8 +262,10 @@
     "note": "Android-клиент jac.red · передача в плеер"
   },
   "Adaptive-TV-Launcher": {
-    "shelves": ["media"],
-    "title": "Adaptive TV Launcher",
+    "shelves": [
+      "media"
+    ],
+    "title": "Адаптивный ТВ-лаунчер",
     "platforms": [
       "android"
     ],
@@ -245,8 +275,10 @@
     "order": 22
   },
   "SpeechBlocker": {
-    "shelves": ["media"],
-    "title": "Speech Blocker",
+    "shelves": [
+      "media"
+    ],
+    "title": "Микшер фоновых шумов",
     "platforms": [
       "android"
     ],
@@ -257,7 +289,9 @@
     "note": "Офлайн · без микрофона"
   },
   "APK-Catalog": {
-    "shelves": ["tools"],
+    "shelves": [
+      "tools"
+    ],
     "title": "APK Каталог",
     "platforms": [
       "android"
@@ -269,7 +303,9 @@
     "note": "JSON-каталоги · выбор и фоновая загрузка APK"
   },
   "Ugol": {
-    "shelves": ["home"],
+    "shelves": [
+      "home"
+    ],
     "title": "Угол",
     "platforms": [
       "android"
@@ -281,14 +317,51 @@
     "note": "Android-проектор · калибровка стен и пола · веб-пульт"
   },
   "FireLamp-Portable": {
-    "shelves": ["home"],
-    "releaseTag": "v3.2.0-esp8266-events-ui-v4",
-    "releaseCards": [
-      {"id":"FireLamp-S2-381","tag":"s2mini-3.8.1-portable-1","title":"FireLamp · S2 Mini 3.8.1","platforms":["windows"],"collections":["windows"],"order":26.1,"note":"Полный комплект для ESP32-S2 · не для ESP8266"},
-      {"id":"FireLamp-S2-42","tag":"s2mini-4.2-portable-1","title":"FireLamp · S2 Mini 4.2","platforms":["windows"],"collections":["windows"],"order":26.2,"note":"Полный комплект для ESP32-S2 · не для ESP8266"},
-      {"id":"FireLamp-Android","tag":"android-v1.1.5","title":"FireLamp · Android","platforms":["android"],"collections":["android"],"order":26.3,"note":"Пульт лампы · отдельное Android-приложение"}
+    "shelves": [
+      "home"
     ],
-    "title": "FireLamp Portable",
+    "releaseCards": [
+      {
+        "id": "FireLamp-S2-381",
+        "tag": "s2mini-3.8.1-portable-1",
+        "title": "Огненная лампа · S2 Mini 3.8.1",
+        "platforms": [
+          "windows"
+        ],
+        "collections": [
+          "windows"
+        ],
+        "order": 26.1,
+        "note": "Полный комплект для ESP32-S2 · не для ESP8266"
+      },
+      {
+        "id": "FireLamp-S2-42",
+        "tag": "s2mini-4.2-portable-1",
+        "title": "Огненная лампа · S2 Mini 4.2",
+        "platforms": [
+          "windows"
+        ],
+        "collections": [
+          "windows"
+        ],
+        "order": 26.2,
+        "note": "Полный комплект для ESP32-S2 · не для ESP8266"
+      },
+      {
+        "id": "FireLamp-Android",
+        "title": "Огненная лампа · пульт Android",
+        "platforms": [
+          "android"
+        ],
+        "collections": [
+          "android"
+        ],
+        "order": 26.3,
+        "note": "Пульт лампы · отдельное Android-приложение",
+        "tagPattern": "^android-v"
+      }
+    ],
+    "title": "Огненная лампа · сборка ESP8266",
     "platforms": [
       "windows"
     ],
@@ -296,11 +369,14 @@
     "color": "orange",
     "category": "Лампы и ESP8266 / ESP32",
     "order": 26,
-    "note": "Обновление событий v4: DEMO после OFF, пропуск :00 и защита от повторов в минуте. Только совместимая база ESP8266 3.2.0 — см. инструкцию релиза. Не полный комплект; S2 Mini и Android — отдельно."
+    "note": "Обновление ESP8266 3.2.0 · нужен полный комплект инструментов · S2 Mini и Android — отдельно",
+    "releasePattern": "^v3\\.2\\.0-esp8266-"
   },
   "GitShelf": {
-    "shelves": ["tools"],
-    "title": "GitShelf",
+    "shelves": [
+      "tools"
+    ],
+    "title": "GitShelf · библиотека программ",
     "platforms": [
       "windows"
     ],
@@ -311,8 +387,10 @@
     "note": "Web 0.3.0 и Classic 0.2.0 · переносимая библиотека релизов GitHub"
   },
   "ShadeRoutes": {
-    "shelves": ["maps"],
-    "title": "ShadeRoutes · Маршруты по тени",
+    "shelves": [
+      "maps"
+    ],
+    "title": "Маршруты по тени · ShadeRoutes",
     "platforms": [
       "android"
     ],
@@ -323,8 +401,10 @@
     "note": "Canvas и MapLibre GL · офлайн-поиск и расчётная тень · Android 8+"
   },
   "EvaFiles": {
-    "shelves": ["tools"],
-    "title": "EvaFiles",
+    "shelves": [
+      "tools"
+    ],
+    "title": "Файлы Евы",
     "platforms": [
       "android"
     ],
@@ -335,8 +415,10 @@
     "note": "Две панели · SMB/SFTP/FTP · складной экран · Android 8+"
   },
   "EvaDocs": {
-    "shelves": ["tools"],
-    "title": "EvaDocs",
+    "shelves": [
+      "tools"
+    ],
+    "title": "Документы Евы",
     "platforms": [
       "android"
     ],
@@ -347,7 +429,9 @@
     "note": "PDF, DOCX, XLSX, текст и картинки · офлайн · Android 8+"
   },
   "EvaShadow": {
-    "shelves": ["notes"],
+    "shelves": [
+      "notes"
+    ],
     "title": "Тень Евы 1.x",
     "platforms": [
       "android"
@@ -356,22 +440,25 @@
     "color": "purple",
     "category": "Голос и заметки",
     "order": 32,
-    "note": "1.x · лёгкая самостоятельная версия · Android 13+",
+    "note": "Лёгкая самостоятельная 1.x · Android 13+ · отдельно от 2.0",
     "description": "Лёгкая самостоятельная версия для офлайн-диктовки. Не требуется для 2.0; новые функции развиваются в 2.0, здесь — необходимые исправления.",
-    "previewCards": [
+    "releaseTag": "v0.3.15",
+    "releaseCards": [
       {
         "id": "EvaShadow2",
-        "tag": "v2.0.0-beta.24",
+        "tagPattern": "^v2\\.",
         "title": "Тень Евы 2.0",
-        "description": "Быстрая офлайн-диктовка GigaAM. По желанию — Qwen, правка текста карандашом и поиск по выбранным документам.",
-        "note": "Основная развиваемая версия · beta.24 · Qwen не нужен для диктовки",
+        "description": "Офлайн-диктовка GigaAM, клавиатурная Феечка и необязательный локальный чат Qwen. Общие модели из Мешочка Евы.",
+        "note": "Основная версия · Android 13+ · Qwen не нужен для диктовки",
         "order": 0
       }
     ]
   },
   "MemoryOfShadow": {
-    "shelves": ["notes"],
-    "title": "Память Тени",
+    "shelves": [
+      "notes"
+    ],
+    "title": "Память Евы",
     "platforms": [
       "android"
     ],
@@ -379,8 +466,8 @@
     "color": "purple",
     "category": "Голос и заметки",
     "order": 0.5,
-    "note": "0.2.5 · выбор 1.x / 2.0 в настройках записи · в «Авто» приоритет у первой",
-    "description": "Отдельный голосовой блокнот и дополнение к Феечке. Запись и прослушивание работают самостоятельно; для офлайн-расшифровки выбирайте Тень Евы 1.x или 2.0."
+    "note": "Запись и прослушивание работают самостоятельно · модель для расшифровки загружается отдельно",
+    "description": "Голосовые и текстовые заметки, запись и прослушивание. Офлайн-расшифровка внутри блокнота с общей моделью из Мешочка или через совместимую Тень."
   },
   "rutracker-switch-tags": {
     "title": "Рутрекер — метки",
@@ -394,7 +481,9 @@
     "note": "Цветные метки · свои правила и скрытие тем · автообновление через GitHub"
   },
   "na-rayone-rooms": {
-    "shelves": ["maps"],
+    "shelves": [
+      "maps"
+    ],
     "title": "На районе",
     "platforms": [
       "android"
@@ -407,8 +496,10 @@
     "note": "Android и веб-версия · шесть тем · кэш просмотренных областей карты"
   },
   "MultiToolHub-Engineers": {
-    "shelves": ["tools"],
-    "title": "MultiTool Hub Engineers",
+    "shelves": [
+      "tools"
+    ],
+    "title": "Мультитул · инструменты инженера",
     "platforms": [
       "windows"
     ],
@@ -420,7 +511,9 @@
     "note": "Windows x64 · portable и установщик · Python уже в комплекте"
   },
   "LapkiEva": {
-    "shelves": ["notes"],
+    "shelves": [
+      "notes"
+    ],
     "title": "Лапки Евы",
     "platforms": [
       "android"
@@ -429,11 +522,13 @@
     "color": "purple",
     "category": "Голос и заметки",
     "order": 0.7,
-    "description": "Клавиатура с обычной и раздельной раскладкой, свайпом, жестами редактирования и офлайн-диктовкой.",
-    "note": "Android 12+ · ARM64 · диктовка с загруженной моделью"
+    "description": "Клавиатура с обычной и раздельной раскладкой, свайпом, офлайн-диктовкой и необязательными локальными S2-подсказками следующего слова.",
+    "note": "Android 12+ · ARM64 · S2 работает отдельно от Qwen"
   },
   "EvaDay": {
-    "shelves": ["tools"],
+    "shelves": [
+      "tools"
+    ],
     "title": "День Евы",
     "platforms": [
       "android"
@@ -443,10 +538,12 @@
     "category": "Работа",
     "order": 0.9,
     "description": "Календарь, будильники, таймер и геозоны. Выбор места на OpenStreetMap или OpenFreeMap.",
-    "note": "Android 8+ · тестовая сборка · правила будильников 2026/27"
+    "note": "Android 8+ · календарь, будильники и геозоны · ограничения — в описании выпуска"
   },
   "EvaBag": {
-    "shelves": ["notes"],
+    "shelves": [
+      "notes"
+    ],
     "title": "Мешочек Евы",
     "platforms": [
       "android"
@@ -459,27 +556,117 @@
     "note": "Модели загружаются отдельно · для Тени, Памяти и Лапок"
   },
   "Eva-to-Drive": {
-    "shelves": ["tools"],
-    "title":"Eva to Drive",
-    "platforms":["windows","android"],
-    "collections":["windows","android"],
-    "category":"Файлы и хранение",
-    "icon":"folder",
-    "color":"blue",
-    "order":7.1,
-    "description":"Личный Telegram-диск на Windows и доступ к тому же диску через EvaFiles на Android. Общий индекс, файлы по запросу.",
-    "note":"Тестовые модификации · Windows и Android скачиваются отдельно · авторство оригинальных компонентов сохранено"
+    "shelves": [
+      "tools"
+    ],
+    "title": "Диск Евы · Telegram",
+    "platforms": [
+      "windows",
+      "android"
+    ],
+    "collections": [
+      "windows",
+      "android"
+    ],
+    "category": "Файлы и хранение",
+    "icon": "folder",
+    "color": "blue",
+    "order": 7.1,
+    "description": "Личный Telegram-диск на Windows и доступ к тому же диску через EvaFiles на Android. Общий индекс, файлы по запросу.",
+    "note": "Тестовые модификации · Windows и Android скачиваются отдельно · авторство оригинальных компонентов сохранено"
   },
   "EvaBooksTransfer": {
-    "shelves": ["tools"],
-    "title":"Полка от Евы",
-    "platforms":["android"],
-    "collections":["android"],
-    "category":"Книги и чтение",
-    "icon":"document",
-    "color":"green",
-    "order":7.2,
-    "description":"Книги на XTEINK по Wi-Fi, каталоги OPDS и подготовка карты памяти на читалке или в ZIP.",
-    "note":"Предварительная Android-сборка · APK и исходники в релизе"
+    "shelves": [
+      "tools"
+    ],
+    "title": "Полка от Евы",
+    "platforms": [
+      "android"
+    ],
+    "collections": [
+      "android"
+    ],
+    "category": "Книги и чтение",
+    "icon": "document",
+    "color": "green",
+    "order": 7.2,
+    "description": "Книги на XTEINK по Wi-Fi, каталоги OPDS и подготовка карты памяти на читалке или в ZIP.",
+    "note": "Предварительная Android-сборка · APK и исходники в релизе"
+  },
+  "Navi": {
+    "title": "Нави",
+    "platforms": [
+      "android"
+    ],
+    "shelves": [
+      "tools"
+    ],
+    "category": "Сайты и браузер",
+    "icon": "grid",
+    "color": "purple",
+    "order": 0.95,
+    "description": "Ваши сайты как приложения: группы, быстрые действия, карты лояльности, фильтры и локальные резервные копии.",
+    "note": "Android 8+ · ARM64 · системный WebView · ограничения банков — в описании"
+  },
+  "ShadowDesk": {
+    "title": "Стол Тени",
+    "platforms": [
+      "android"
+    ],
+    "shelves": [
+      "notes",
+      "tools"
+    ],
+    "category": "Заметки и поиск",
+    "icon": "folder",
+    "color": "purple",
+    "order": 0.85,
+    "description": "Входящие заметки, ссылки и файлы; локальный поиск по смыслу с выбранной моделью.",
+    "note": "Android · модель поиска загружается отдельно"
+  },
+  "Televa": {
+    "title": "Телева",
+    "platforms": [
+      "android"
+    ],
+    "shelves": [
+      "media"
+    ],
+    "category": "ТВ и IPTV",
+    "icon": "tv",
+    "color": "purple",
+    "order": 20.1,
+    "description": "IPTV-плеер для Android TV и телефона: просмотр каналов из выбранных источников.",
+    "note": "Android · интерфейс телефона и телевизора"
+  },
+  "na-rayone": {
+    "title": "На районе · веб-доска",
+    "platforms": [
+      "other"
+    ],
+    "shelves": [
+      "maps"
+    ],
+    "category": "Поручения и карты",
+    "icon": "layers",
+    "color": "purple",
+    "order": 34.1,
+    "description": "Веб-доска поручений с картой, общими ссылками и локальными фотографиями.",
+    "note": "Веб-прототип · исходники и запуск в репозитории"
+  },
+  "tv-channels-list": {
+    "title": "Телева · список каналов",
+    "platforms": [
+      "other"
+    ],
+    "shelves": [
+      "media"
+    ],
+    "category": "ТВ и IPTV",
+    "icon": "document",
+    "color": "purple",
+    "order": 70,
+    "description": "Резервный список российских каналов для Телевы с обновлением через GitHub Actions.",
+    "note": "Вспомогательный проект · отдельного приложения нет"
   }
 }

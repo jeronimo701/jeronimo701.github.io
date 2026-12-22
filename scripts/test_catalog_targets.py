@@ -2,6 +2,7 @@
 import json
 import unittest
 from pathlib import Path
+from update_catalog import infer_platforms,select_release
 
 class TargetTests(unittest.TestCase):
     @classmethod
@@ -34,10 +35,45 @@ class TargetTests(unittest.TestCase):
 
     def test_firelamp_versions_are_not_mixed(self):
         card=self.cards['FireLamp-Portable']
-        self.assertEqual(card['latest']['tag'],'v3.2.0-esp8266-events-ui-v4')
+        self.assertTrue(card['latest']['tag'].startswith('v3.2.0-esp8266-'))
         self.assertEqual(card['latestUrl'],card['latest']['url'])
-        for key,tag in [('FireLamp-S2-381','s2mini-3.8.1-portable-1'),('FireLamp-S2-42','s2mini-4.2-portable-1'),('FireLamp-Android','android-v1.1.5')]:
+        for key,tag in [('FireLamp-S2-381','s2mini-3.8.1-portable-1'),('FireLamp-S2-42','s2mini-4.2-portable-1')]:
             self.assertEqual(self.cards[key]['latest']['tag'],tag)
             self.assertEqual(self.cards[key]['latestUrl'],self.cards[key]['latest']['url'])
+        android=self.cards['FireLamp-Android']
+        self.assertTrue(android['latest']['tag'].startswith('android-v'))
+        self.assertTrue(any(a['name'].endswith('.apk') for a in android['latest']['assets']))
+
+    def test_shadow_stable_and_legacy_are_separate(self):
+        current=self.cards['EvaShadow2'];legacy=self.cards['EvaShadow']
+        self.assertTrue(current['latest']['tag'].startswith('v2.'))
+        self.assertIsNone(current['preview'])
+        self.assertEqual(legacy['latest']['tag'],'v0.3.15')
+        self.assertLess(current['order'],legacy['order'])
+
+    def test_new_android_apps_have_russian_names_and_filters(self):
+        for key,title in [('Navi','Нави'),('ShadowDesk','Стол Тени'),('Televa','Телева')]:
+            self.assertEqual(self.cards[key]['title'],title)
+            self.assertIn('android',self.cards[key]['platforms'])
+            self.assertTrue(self.cards[key]['shelves'])
+
+class SelectionTests(unittest.TestCase):
+    def test_future_android_release_is_selected_without_firmware_or_preview(self):
+        def release(tag,date,preview=False,draft=False):return dict(tag_name=tag,published_at=date,prerelease=preview,draft=draft)
+        rows=[release('android-v1.3','2027-01-01'),release('v3.2.0-esp8266-next','2027-01-05'),release('android-v1.4-beta','2027-01-07',True),release('android-v1.2','2026-12-01'),release('android-v1.5','2027-01-09',draft=True)]
+        selected=select_release(rows,{'tagPattern':'^android-v'},lambda tag:self.fail('No fixed-tag lookup expected'))
+        self.assertEqual(selected['tag_name'],'android-v1.3')
+        self.assertIsNone(select_release(rows,{'tagPattern':'^unknown-'},lambda tag:None))
+
+    def test_legacy_release_outside_first_page_is_looked_up_by_tag(self):
+        old=dict(tag_name='v0.3.15',draft=False,prerelease=False)
+        calls=[]
+        def lookup(tag):calls.append(tag);return old
+        self.assertEqual(select_release([],{'tag':'v0.3.15'},lookup),old)
+        self.assertEqual(calls,['v0.3.15'])
+
+    def test_new_apk_is_android_even_without_manual_override(self):
+        rows=[dict(draft=False,assets=[dict(name='NewApp-1.0.apk'),dict(name='NewApp-1.0-sources.zip')])]
+        self.assertEqual(infer_platforms({'topics':[],'description':''},rows),['android'])
 
 if __name__=='__main__': unittest.main()

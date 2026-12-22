@@ -1,11 +1,11 @@
 {
   "owner": "jeronimo701",
-  "generatedAt": "2026-12-17T17:10:31.389728+00:00",
+  "generatedAt": "2026-12-22T13:26:12.527665+00:00",
   "projects": [
     {
       "id": "EvaShadow2",
       "title": "Тень Евы 2.0",
-      "description": "Быстрая офлайн-диктовка GigaAM. По желанию — Qwen, правка текста карандашом и поиск по выбранным документам.",
+      "description": "Офлайн-диктовка GigaAM, клавиатурная Феечка и необязательный локальный чат Qwen. Общие модели из Мешочка Евы.",
       "platforms": [
         "android"
       ],
@@ -19,57 +19,47 @@
       "icon": "wave",
       "color": "purple",
       "order": 0,
-      "note": "Основная развиваемая версия · beta.24 · Qwen не нужен для диктовки",
+      "note": "Основная версия · Android 13+ · Qwen не нужен для диктовки",
       "fork": false,
       "archived": false,
       "url": "https://github.com/jeronimo701/EvaShadow",
-      "latestUrl": null,
-      "latest": null,
-      "preview": {
-        "tag": "v2.0.0-beta.24",
-        "name": "Тень Евы 2.0 · beta.24",
-        "url": "https://github.com/jeronimo701/EvaShadow/releases/tag/v2.0.0-beta.24",
-        "date": "2026-12-08T14:10:59Z",
+      "latestUrl": "https://github.com/jeronimo701/EvaShadow/releases/latest",
+      "latest": {
+        "tag": "v2.0.10",
+        "name": "Тень Евы 2.0.10",
+        "url": "https://github.com/jeronimo701/EvaShadow/releases/tag/v2.0.10",
+        "date": "2026-12-22T12:53:50Z",
         "assets": [
           {
-            "name": "ASSET-NOTICE.md",
-            "size": 407,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.24/ASSET-NOTICE.md"
+            "name": "EvaShadow-2.0.10-Source-Build-Kit.zip",
+            "size": 7571,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.10/EvaShadow-2.0.10-Source-Build-Kit.zip"
           },
           {
-            "name": "EvaShadow2-2.0.0-beta.24-sources.zip",
-            "size": 52594454,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.24/EvaShadow2-2.0.0-beta.24-sources.zip"
+            "name": "EvaShadow-2.0.10-sources.zip",
+            "size": 55675909,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.10/EvaShadow-2.0.10-sources.zip"
           },
           {
-            "name": "EvaShadow2-2.0.0-beta.24.apk",
-            "size": 36044640,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.24/EvaShadow2-2.0.0-beta.24.apk"
-          },
-          {
-            "name": "LICENSE",
-            "size": 1096,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.24/LICENSE"
+            "name": "EvaShadow-2.0.10.apk",
+            "size": 34959336,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.10/EvaShadow-2.0.10.apk"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 448,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.24/SHA256SUMS.txt"
-          },
-          {
-            "name": "THIRD-PARTY-NOTICES.md",
-            "size": 2270,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.0-beta.24/THIRD-PARTY-NOTICES.md"
+            "size": 286,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.10/SHA256SUMS.txt"
           }
         ]
       },
+      "preview": null,
       "channels": [],
-      "updated": "2026-12-08T14:10:59Z"
+      "updated": "2026-12-22T12:53:50Z"
     },
     {
       "id": "MemoryOfShadow",
-      "title": "Память Тени",
-      "description": "Отдельный голосовой блокнот и дополнение к Феечке. Запись и прослушивание работают самостоятельно; для офлайн-расшифровки выбирайте Тень Евы 1.x или 2.0.",
+      "title": "Память Евы",
+      "description": "Голосовые и текстовые заметки, запись и прослушивание. Офлайн-расшифровка внутри блокнота с общей моделью из Мешочка или через совместимую Тень.",
       "platforms": [
         "android"
       ],
@@ -83,7 +73,7 @@
       "icon": "document",
       "color": "purple",
       "order": 0.5,
-      "note": "0.2.5 · выбор 1.x / 2.0 в настройках записи · в «Авто» приоритет у первой",
+      "note": "Запись и прослушивание работают самостоятельно · модель для расшифровки загружается отдельно",
       "fork": false,
       "archived": false,
       "url": "https://github.com/jeronimo701/MemoryOfShadow",
@@ -118,7 +108,7 @@
     {
       "id": "LapkiEva",
       "title": "Лапки Евы",
-      "description": "Клавиатура с обычной и раздельной раскладкой, свайпом, жестами редактирования и офлайн-диктовкой.",
+      "description": "Клавиатура с обычной и раздельной раскладкой, свайпом, офлайн-диктовкой и необязательными локальными S2-подсказками следующего слова.",
       "platforms": [
         "android"
       ],
@@ -132,42 +122,37 @@
       "icon": "sliders",
       "color": "purple",
       "order": 0.7,
-      "note": "Android 12+ · ARM64 · диктовка с загруженной моделью",
+      "note": "Android 12+ · ARM64 · S2 работает отдельно от Qwen",
       "fork": false,
       "archived": false,
       "url": "https://github.com/jeronimo701/LapkiEva",
       "latestUrl": "https://github.com/jeronimo701/LapkiEva/releases/latest",
       "latest": {
-        "tag": "v1.1.12",
-        "name": "Лапки Евы 1.1.12",
-        "url": "https://github.com/jeronimo701/LapkiEva/releases/tag/v1.1.12",
-        "date": "2026-12-16T08:15:53Z",
+        "tag": "v1.1.15",
+        "name": "Лапки Евы 1.1.15",
+        "url": "https://github.com/jeronimo701/LapkiEva/releases/tag/v1.1.15",
+        "date": "2026-12-22T13:11:54Z",
         "assets": [
           {
-            "name": "LapkiEva-1.1.12-arm64-v8a.apk",
-            "size": 131144836,
-            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.12/LapkiEva-1.1.12-arm64-v8a.apk"
+            "name": "LapkiEva-1.1.15-arm64.apk",
+            "size": 126381120,
+            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.15/LapkiEva-1.1.15-arm64.apk"
           },
           {
-            "name": "LapkiEva-1.1.12-sources.zip",
-            "size": 98516939,
-            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.12/LapkiEva-1.1.12-sources.zip"
+            "name": "LapkiEva-1.1.15-sources.zip",
+            "size": 121069307,
+            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.15/LapkiEva-1.1.15-sources.zip"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 280,
-            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.12/SHA256SUMS.txt"
-          },
-          {
-            "name": "SOURCE-MANIFEST.json",
-            "size": 80662,
-            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.12/SOURCE-MANIFEST.json"
+            "size": 186,
+            "url": "https://github.com/jeronimo701/LapkiEva/releases/download/v1.1.15/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-16T08:15:53Z"
+      "updated": "2026-12-22T13:11:54Z"
     },
     {
       "id": "EvaBag",
@@ -224,6 +209,51 @@
       "updated": "2026-12-17T08:26:13Z"
     },
     {
+      "id": "ShadowDesk",
+      "title": "Стол Тени",
+      "description": "Входящие заметки, ссылки и файлы; локальный поиск по смыслу с выбранной моделью.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "shelves": [
+        "notes",
+        "tools"
+      ],
+      "category": "Заметки и поиск",
+      "icon": "folder",
+      "color": "purple",
+      "order": 0.85,
+      "note": "Android · модель поиска загружается отдельно",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/ShadowDesk",
+      "latestUrl": "https://github.com/jeronimo701/ShadowDesk/releases/latest",
+      "latest": {
+        "tag": "v0.3.5",
+        "name": "Стол Тени 0.3.5",
+        "url": "https://github.com/jeronimo701/ShadowDesk/releases/tag/v0.3.5",
+        "date": "2026-12-17T09:10:39Z",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 88,
+            "url": "https://github.com/jeronimo701/ShadowDesk/releases/download/v0.3.5/SHA256SUMS.txt"
+          },
+          {
+            "name": "ShadowDesk-0.3.5.apk",
+            "size": 20383245,
+            "url": "https://github.com/jeronimo701/ShadowDesk/releases/download/v0.3.5/ShadowDesk-0.3.5.apk"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-17T09:10:39Z"
+    },
+    {
       "id": "EvaDay",
       "title": "День Евы",
       "description": "Календарь, будильники, таймер и геозоны. Выбор места на OpenStreetMap или OpenFreeMap.",
@@ -240,7 +270,7 @@
       "icon": "document",
       "color": "orange",
       "order": 0.9,
-      "note": "Android 8+ · тестовая сборка · правила будильников 2026/27",
+      "note": "Android 8+ · календарь, будильники и геозоны · ограничения — в описании выпуска",
       "fork": false,
       "archived": false,
       "url": "https://github.com/jeronimo701/EvaDay",
@@ -273,8 +303,62 @@
       "updated": "2026-12-17T14:27:28Z"
     },
     {
+      "id": "Navi",
+      "title": "Нави",
+      "description": "Ваши сайты как приложения: группы, быстрые действия, карты лояльности, фильтры и локальные резервные копии.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "shelves": [
+        "tools"
+      ],
+      "category": "Сайты и браузер",
+      "icon": "grid",
+      "color": "purple",
+      "order": 0.95,
+      "note": "Android 8+ · ARM64 · системный WebView · ограничения банков — в описании",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/Navi",
+      "latestUrl": "https://github.com/jeronimo701/Navi/releases/latest",
+      "latest": {
+        "tag": "v0.1.61",
+        "name": "Нави 0.1.61",
+        "url": "https://github.com/jeronimo701/Navi/releases/tag/v0.1.61",
+        "date": "2026-12-22T13:17:27Z",
+        "assets": [
+          {
+            "name": "Navi-0.1.61-bank-audit.md",
+            "size": 5958,
+            "url": "https://github.com/jeronimo701/Navi/releases/download/v0.1.61/Navi-0.1.61-bank-audit.md"
+          },
+          {
+            "name": "Navi-0.1.61-global-root-arm64.apk",
+            "size": 5961538,
+            "url": "https://github.com/jeronimo701/Navi/releases/download/v0.1.61/Navi-0.1.61-global-root-arm64.apk"
+          },
+          {
+            "name": "Navi-0.1.61-source.zip",
+            "size": 7889467,
+            "url": "https://github.com/jeronimo701/Navi/releases/download/v0.1.61/Navi-0.1.61-source.zip"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 281,
+            "url": "https://github.com/jeronimo701/Navi/releases/download/v0.1.61/SHA256SUMS.txt"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-22T13:17:27Z"
+    },
+    {
       "id": "NeonPlayer-Android",
-      "title": "Neon Player · Android",
+      "title": "Неон · плеер для Android",
       "description": "Neon Player для Android: Full на libmpv и завершённая Lite 0.6.0. Файлы, сетевые источники, шейдеры и гибкое управление.",
       "platforms": [
         "android"
@@ -368,7 +452,7 @@
     },
     {
       "id": "mpv-neon",
-      "title": "Neon Player · Windows",
+      "title": "Неон · плеер для Windows",
       "description": "Плеер Windows на базе mpv/uosc: темы, плейлисты, настройки звука, Anime4K и TorrServer. Установщик и Portable.",
       "platforms": [
         "windows"
@@ -499,7 +583,7 @@
     },
     {
       "id": "UPScanner",
-      "title": "UPScanner",
+      "title": "Сверка оборудования · UPScanner",
       "description": "Сверка оборудования по накладным и актам: сканирование кодов, контроль количества и архив. Windows и Android.",
       "platforms": [
         "windows",
@@ -561,7 +645,7 @@
     },
     {
       "id": "ConferenceDirector",
-      "title": "ConferenceDirector",
+      "title": "Режиссёр конференций",
       "description": "Пульт для конференций: презентации, медиа, таймер, очередь выступлений и вывод на отдельный экран.",
       "platforms": [
         "windows"
@@ -694,7 +778,7 @@
     },
     {
       "id": "AcronisImageTool",
-      "title": "Acronis Image Tool",
+      "title": "Acronis · каталог образов",
       "description": "Каталог TIB/TIBX: поиск образов по оборудованию и ОС, источники SMB/FTP/HTTPS и копирование на флешку. Windows x64.",
       "platforms": [
         "windows"
@@ -738,7 +822,7 @@
     },
     {
       "id": "Eva-to-Drive",
-      "title": "Eva to Drive",
+      "title": "Диск Евы · Telegram",
       "description": "Личный Telegram-диск на Windows и доступ к тому же диску через EvaFiles на Android. Общий индекс, файлы по запросу.",
       "platforms": [
         "windows",
@@ -844,7 +928,7 @@
     },
     {
       "id": "AndroidArtifactsCleaner",
-      "title": "Android Artifacts Cleaner",
+      "title": "Очистка Android-артефактов",
       "description": "Windows-утилита для поиска Android-артефактов на дисках и удаления выбранных файлов и папок.",
       "platforms": [
         "windows"
@@ -903,7 +987,7 @@
     },
     {
       "id": "OkdeskAndroid",
-      "title": "Okdesk Mobile",
+      "title": "Okdesk · мобильный клиент",
       "description": "Android-клиент Okdesk и каталогов POScenter: мобильные заявки, поиск, файлы и локальные помощники.",
       "platforms": [
         "android"
@@ -977,7 +1061,7 @@
     },
     {
       "id": "OkdeskAssistant",
-      "title": "Okdesk Assistant",
+      "title": "Okdesk · помощник",
       "description": "Android-помощник для Okdesk: быстрые ответы, сценарии и смена статуса через Accessibility.",
       "platforms": [
         "android"
@@ -1088,7 +1172,7 @@
     },
     {
       "id": "Poscenter-file-catalog-plus",
-      "title": "POScenter Files",
+      "title": "POScenter · файлы и загрузки",
       "description": "Tampermonkey для POScenter Files: рекурсивный поиск, загрузка папок, предпросмотр и ссылки. С автообновлением.",
       "platforms": [
         "scripts"
@@ -1219,7 +1303,7 @@
     },
     {
       "id": "DuckDeck-hbmenu",
-      "title": "DuckDeck hbmenu",
+      "title": "DuckDeck · меню Switch",
       "description": "Homebrew-меню Nintendo Switch с сеткой приложений, настраиваемыми столбцами и размером иконок. Форк nx-hbmenu.",
       "platforms": [
         "switch"
@@ -1301,7 +1385,7 @@
     },
     {
       "id": "ultra-bootscreen-manager",
-      "title": "Ultra Bootscreen Manager",
+      "title": "Заставки Switch · менеджер",
       "description": "Смена заставок UltraNX на Nintendo Switch: предпросмотр, резервные копии, восстановление и интерфейс RU/EN.",
       "platforms": [
         "switch"
@@ -1363,7 +1447,7 @@
     },
     {
       "id": "ultra-bootscreen-editor",
-      "title": "Ultra Bootscreen Editor",
+      "title": "Заставки Switch · редактор для Windows",
       "description": "Редактор заставок UltraNX для Windows: кадрирование, текст, предпросмотр и пакетный экспорт BMP для Switch.",
       "platforms": [
         "windows"
@@ -1451,7 +1535,7 @@
     },
     {
       "id": "GlowSyncNext",
-      "title": "GlowSync Next",
+      "title": "Подсветка экрана · GlowSync",
       "description": "Ambilight для Windows: подсветка экрана, музыка и эффекты; Skydimo, Adalight, WLED и несколько контроллеров.",
       "platforms": [
         "windows"
@@ -1510,7 +1594,7 @@
     },
     {
       "id": "beam-windows-tool",
-      "title": "Beam Windows Tool",
+      "title": "XREAL Beam · инструменты Windows",
       "description": "Инструменты Windows для XREAL Beam: диагностика ADB, снимки настроек, APK и пользовательские команды.",
       "platforms": [
         "windows"
@@ -1537,7 +1621,7 @@
     },
     {
       "id": "NeonTorr",
-      "title": "NeonTorr",
+      "title": "НеонТорр · плеер с TorrServer",
       "description": "Отдельный Android-плеер на libmpv со встроенным TorrServer MatriX.151: поиск, библиотека и запуск просмотра из одного приложения.",
       "platforms": [
         "android"
@@ -1630,6 +1714,55 @@
       "updated": "2026-12-02T10:52:20Z"
     },
     {
+      "id": "Televa",
+      "title": "Телева",
+      "description": "IPTV-плеер для Android TV и телефона: просмотр каналов из выбранных источников.",
+      "platforms": [
+        "android"
+      ],
+      "collections": [
+        "android"
+      ],
+      "shelves": [
+        "media"
+      ],
+      "category": "ТВ и IPTV",
+      "icon": "tv",
+      "color": "purple",
+      "order": 20.1,
+      "note": "Android · интерфейс телефона и телевизора",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/Televa",
+      "latestUrl": "https://github.com/jeronimo701/Televa/releases/latest",
+      "latest": {
+        "tag": "v0.2.0",
+        "name": "Televa 0.2.0",
+        "url": "https://github.com/jeronimo701/Televa/releases/tag/v0.2.0",
+        "date": "2026-12-21T06:52:08Z",
+        "assets": [
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 175,
+            "url": "https://github.com/jeronimo701/Televa/releases/download/v0.2.0/SHA256SUMS.txt"
+          },
+          {
+            "name": "Televa-0.2.0-source.zip",
+            "size": 15326772,
+            "url": "https://github.com/jeronimo701/Televa/releases/download/v0.2.0/Televa-0.2.0-source.zip"
+          },
+          {
+            "name": "Televa-0.2.0.apk",
+            "size": 9420984,
+            "url": "https://github.com/jeronimo701/Televa/releases/download/v0.2.0/Televa-0.2.0.apk"
+          }
+        ]
+      },
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-21T06:52:08Z"
+    },
+    {
       "id": "JacRed-Android",
       "title": "JacRed для Android",
       "description": "Android-клиент для JacRed и jac.red: онлайн-поиск раздач, magnet и .torrent, интерфейс телефона и Android TV.",
@@ -1680,7 +1813,7 @@
     },
     {
       "id": "Adaptive-TV-Launcher",
-      "title": "Adaptive TV Launcher",
+      "title": "Адаптивный ТВ-лаунчер",
       "description": "Настраиваемый лаунчер для Android TV / Google TV: категории приложений, четыре компоновки, оформление и локальное веб-управление.",
       "platforms": [
         "android"
@@ -1701,30 +1834,30 @@
       "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher",
       "latestUrl": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/latest",
       "latest": {
-        "tag": "v1.1.9",
-        "name": "Adaptive TV Launcher 1.1.9",
-        "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/tag/v1.1.9",
-        "date": "2026-12-17T08:19:56Z",
+        "tag": "v1.1.16",
+        "name": "Adaptive TV Launcher 1.1.16",
+        "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/tag/v1.1.16",
+        "date": "2026-12-20T19:43:11Z",
         "assets": [
           {
-            "name": "Adaptive-TV-Launcher-1.1.9.apk",
-            "size": 1815015,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v1.1.9/Adaptive-TV-Launcher-1.1.9.apk"
+            "name": "Adaptive-TV-Launcher-1.1.16.apk",
+            "size": 1831347,
+            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v1.1.16/Adaptive-TV-Launcher-1.1.16.apk"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 97,
-            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v1.1.9/SHA256SUMS.txt"
+            "size": 98,
+            "url": "https://github.com/jeronimo701/Adaptive-TV-Launcher/releases/download/v1.1.16/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-17T08:19:56Z"
+      "updated": "2026-12-20T19:43:11Z"
     },
     {
       "id": "SpeechBlocker",
-      "title": "Speech Blocker",
+      "title": "Микшер фоновых шумов",
       "description": "Офлайн-микшер шумов для Android: подберите фон, который уменьшает разборчивость окружающих разговоров в ваших наушниках.",
       "platforms": [
         "android"
@@ -1971,7 +2104,7 @@
     },
     {
       "id": "FireLamp-Portable",
-      "title": "FireLamp Portable",
+      "title": "Огненная лампа · сборка ESP8266",
       "description": "FireLamp Portable: ESP8266 3.2.0 и Wemos S2 Mini 3.8.1 / 4.2. Полные комплекты Windows x64, отдельные ветки, удобные билдеры.",
       "platforms": [
         "windows"
@@ -1986,7 +2119,7 @@
       "icon": "grid",
       "color": "orange",
       "order": 26,
-      "note": "Обновление событий v4: DEMO после OFF, пропуск :00 и защита от повторов в минуте. Только совместимая база ESP8266 3.2.0 — см. инструкцию релиза. Не полный комплект; S2 Mini и Android — отдельно.",
+      "note": "Обновление ESP8266 3.2.0 · нужен полный комплект инструментов · S2 Mini и Android — отдельно",
       "fork": true,
       "archived": false,
       "url": "https://github.com/jeronimo701/FireLamp-Portable",
@@ -2020,7 +2153,7 @@
     },
     {
       "id": "FireLamp-S2-381",
-      "title": "FireLamp · S2 Mini 3.8.1",
+      "title": "Огненная лампа · S2 Mini 3.8.1",
       "description": "FireLamp Portable: ESP8266 3.2.0 и Wemos S2 Mini 3.8.1 / 4.2. Полные комплекты Windows x64, отдельные ветки, удобные билдеры.",
       "platforms": [
         "windows"
@@ -2089,7 +2222,7 @@
     },
     {
       "id": "FireLamp-S2-42",
-      "title": "FireLamp · S2 Mini 4.2",
+      "title": "Огненная лампа · S2 Mini 4.2",
       "description": "FireLamp Portable: ESP8266 3.2.0 и Wemos S2 Mini 3.8.1 / 4.2. Полные комплекты Windows x64, отдельные ветки, удобные билдеры.",
       "platforms": [
         "windows"
@@ -2158,7 +2291,7 @@
     },
     {
       "id": "FireLamp-Android",
-      "title": "FireLamp · Android",
+      "title": "Огненная лампа · пульт Android",
       "description": "FireLamp Portable: ESP8266 3.2.0 и Wemos S2 Mini 3.8.1 / 4.2. Полные комплекты Windows x64, отдельные ветки, удобные билдеры.",
       "platforms": [
         "android"
@@ -2177,32 +2310,32 @@
       "fork": true,
       "archived": false,
       "url": "https://github.com/jeronimo701/FireLamp-Portable",
-      "latestUrl": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/android-v1.1.5",
+      "latestUrl": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/android-v1.2.5",
       "latest": {
-        "tag": "android-v1.1.5",
-        "name": "FireLamp Android 1.1.5",
-        "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/android-v1.1.5",
-        "date": "2026-12-15T10:37:24Z",
+        "tag": "android-v1.2.5",
+        "name": "FireLamp Control 1.2.5 (Android)",
+        "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/tag/android-v1.2.5",
+        "date": "2026-12-20T09:59:07Z",
         "assets": [
           {
-            "name": "FireLamp-1.1.5.apk",
-            "size": 66157,
-            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/android-v1.1.5/FireLamp-1.1.5.apk"
+            "name": "FireLamp-Control-1.2.5.apk",
+            "size": 107122,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/android-v1.2.5/FireLamp-Control-1.2.5.apk"
           },
           {
-            "name": "FireLamp-Android-1.1.5-source.zip",
-            "size": 42928,
-            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/android-v1.1.5/FireLamp-Android-1.1.5-source.zip"
+            "name": "SHA256SUMS.txt",
+            "size": 93,
+            "url": "https://github.com/jeronimo701/FireLamp-Portable/releases/download/android-v1.2.5/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-15T10:37:24Z"
+      "updated": "2026-12-20T09:59:07Z"
     },
     {
       "id": "GitShelf",
-      "title": "GitShelf",
+      "title": "GitShelf · библиотека программ",
       "description": "GitShelf — переносимая библиотека релизов GitHub для Windows: поиск, несколько версий и архитектур, описания и файлы без сети.",
       "platforms": [
         "windows"
@@ -2256,7 +2389,7 @@
     },
     {
       "id": "ShadeRoutes",
-      "title": "ShadeRoutes · Маршруты по тени",
+      "title": "Маршруты по тени · ShadeRoutes",
       "description": "Карты и маршруты по расчётной тени для Android: офлайн-поиск, сохранённые участки, рельеф, Canvas и MapLibre GL.",
       "platforms": [
         "android"
@@ -2315,7 +2448,7 @@
     },
     {
       "id": "EvaFiles",
-      "title": "EvaFiles",
+      "title": "Файлы Евы",
       "description": "Двухпанельный файловый менеджер Android: локальные папки, SMB, SFTP, FTP/FTPS, архивы и адаптация к складному экрану.",
       "platforms": [
         "android"
@@ -2359,7 +2492,7 @@
     },
     {
       "id": "EvaDocs",
-      "title": "EvaDocs",
+      "title": "Документы Евы",
       "description": "Офлайн-просмотрщик Android: PDF, DOCX, XLSX, текст и изображения; масштабирование, история документов и складной экран.",
       "platforms": [
         "android"
@@ -2418,37 +2551,47 @@
       "icon": "wave",
       "color": "purple",
       "order": 32,
-      "note": "1.x · лёгкая самостоятельная версия · Android 13+",
+      "note": "Лёгкая самостоятельная 1.x · Android 13+ · отдельно от 2.0",
       "fork": false,
       "archived": false,
       "url": "https://github.com/jeronimo701/EvaShadow",
-      "latestUrl": "https://github.com/jeronimo701/EvaShadow/releases/latest",
+      "latestUrl": "https://github.com/jeronimo701/EvaShadow/releases/tag/v0.3.15",
       "latest": {
-        "tag": "v2.0.9",
-        "name": "Тень Евы 2.0.9",
-        "url": "https://github.com/jeronimo701/EvaShadow/releases/tag/v2.0.9",
-        "date": "2026-12-12T13:06:37Z",
+        "tag": "v0.3.15",
+        "name": "Тень Евы 0.3.15",
+        "url": "https://github.com/jeronimo701/EvaShadow/releases/tag/v0.3.15",
+        "date": "2026-12-07T06:28:57Z",
         "assets": [
           {
-            "name": "EvaShadow-2.0.9-sources.zip",
-            "size": 55677687,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.9/EvaShadow-2.0.9-sources.zip"
+            "name": "EvaShadow-0.3.15-GigaAM-v4.apk",
+            "size": 188369240,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/EvaShadow-0.3.15-GigaAM-v4.apk"
           },
           {
-            "name": "EvaShadow-2.0.9.apk",
-            "size": 38893158,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.9/EvaShadow-2.0.9.apk"
+            "name": "EvaShadow-0.3.15-sources.zip",
+            "size": 44834420,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/EvaShadow-0.3.15-sources.zip"
+          },
+          {
+            "name": "EvaShadow-0.3.15.apk",
+            "size": 28673999,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/EvaShadow-0.3.15.apk"
+          },
+          {
+            "name": "GigaAM-v4-LICENSE.txt",
+            "size": 1082,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/GigaAM-v4-LICENSE.txt"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 180,
-            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v2.0.9/SHA256SUMS.txt"
+            "size": 371,
+            "url": "https://github.com/jeronimo701/EvaShadow/releases/download/v0.3.15/SHA256SUMS.txt"
           }
         ]
       },
       "preview": null,
       "channels": [],
-      "updated": "2026-12-12T13:06:37Z"
+      "updated": "2026-12-07T06:28:57Z"
     },
     {
       "id": "rutracker-switch-tags",
@@ -2537,8 +2680,35 @@
       "updated": "2026-12-09T06:29:55Z"
     },
     {
+      "id": "na-rayone",
+      "title": "На районе · веб-доска",
+      "description": "Веб-доска поручений с картой, общими ссылками и локальными фотографиями.",
+      "platforms": [
+        "other"
+      ],
+      "collections": [
+        "other"
+      ],
+      "shelves": [
+        "maps"
+      ],
+      "category": "Поручения и карты",
+      "icon": "layers",
+      "color": "purple",
+      "order": 34.1,
+      "note": "Веб-прототип · исходники и запуск в репозитории",
+      "fork": false,
+      "archived": false,
+      "url": "https://github.com/jeronimo701/na-rayone",
+      "latestUrl": null,
+      "latest": null,
+      "preview": null,
+      "channels": [],
+      "updated": "2026-12-17T14:13:39Z"
+    },
+    {
       "id": "MultiToolHub-Engineers",
-      "title": "MultiTool Hub Engineers",
+      "title": "Мультитул · инструменты инженера",
       "description": "Печать и проверка принтеров, HID/COM-сканеров и дисплеев, таблицы ККТ и каталог гарантии. Hub с веб-интерфейсом и клиент Connect.",
       "platforms": [
         "windows"
@@ -2596,71 +2766,31 @@
       "updated": "2026-12-09T07:57:58Z"
     },
     {
-      "id": "na-rayone",
-      "title": "na-rayone",
-      "description": "На районе: русская доска поручений с картой, общими ссылками и локальными фото.",
+      "id": "tv-channels-list",
+      "title": "Телева · список каналов",
+      "description": "Резервный список российских каналов для Телевы с обновлением через GitHub Actions.",
       "platforms": [
         "other"
       ],
       "collections": [
         "other"
       ],
-      "shelves": [],
-      "category": "Другое",
-      "icon": "terminal",
-      "color": "blue",
-      "order": 100,
-      "note": "",
-      "fork": false,
+      "shelves": [
+        "media"
+      ],
+      "category": "ТВ и IPTV",
+      "icon": "document",
+      "color": "purple",
+      "order": 70,
+      "note": "Вспомогательный проект · отдельного приложения нет",
+      "fork": true,
       "archived": false,
-      "url": "https://github.com/jeronimo701/na-rayone",
+      "url": "https://github.com/jeronimo701/tv-channels-list",
       "latestUrl": null,
       "latest": null,
       "preview": null,
       "channels": [],
-      "updated": "2026-12-17T14:13:39Z"
-    },
-    {
-      "id": "ShadowDesk",
-      "title": "ShadowDesk",
-      "description": "Стол Тени: входящие и локальный поиск по смыслу на Android",
-      "platforms": [
-        "other"
-      ],
-      "collections": [
-        "other"
-      ],
-      "shelves": [],
-      "category": "Другое",
-      "icon": "terminal",
-      "color": "blue",
-      "order": 100,
-      "note": "",
-      "fork": false,
-      "archived": false,
-      "url": "https://github.com/jeronimo701/ShadowDesk",
-      "latestUrl": "https://github.com/jeronimo701/ShadowDesk/releases/latest",
-      "latest": {
-        "tag": "v0.3.5",
-        "name": "Стол Тени 0.3.5",
-        "url": "https://github.com/jeronimo701/ShadowDesk/releases/tag/v0.3.5",
-        "date": "2026-12-17T09:10:39Z",
-        "assets": [
-          {
-            "name": "SHA256SUMS.txt",
-            "size": 88,
-            "url": "https://github.com/jeronimo701/ShadowDesk/releases/download/v0.3.5/SHA256SUMS.txt"
-          },
-          {
-            "name": "ShadowDesk-0.3.5.apk",
-            "size": 20383245,
-            "url": "https://github.com/jeronimo701/ShadowDesk/releases/download/v0.3.5/ShadowDesk-0.3.5.apk"
-          }
-        ]
-      },
-      "preview": null,
-      "channels": [],
-      "updated": "2026-12-17T09:10:39Z"
+      "updated": "2026-12-22T00:41:00Z"
     }
   ]
 }
