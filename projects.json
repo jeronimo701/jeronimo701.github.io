@@ -324,7 +324,7 @@
       {
         "id": "FireLamp-S2-381",
         "tag": "s2mini-3.8.1-portable-1",
-        "title": "Огненная лампа · S2 Mini 3.8.1",
+        "title": "Огненная лампа · S2 Mini 3.8.1 · сборщик",
         "platforms": [
           "windows"
         ],
@@ -332,12 +332,12 @@
           "windows"
         ],
         "order": 26.1,
-        "note": "Полный комплект для ESP32-S2 · не для ESP8266"
+        "note": "Полный портативный сборщик для ESP32-S2 · не OTA-прошивка"
       },
       {
         "id": "FireLamp-S2-42",
         "tag": "s2mini-4.2-portable-1",
-        "title": "Огненная лампа · S2 Mini 4.2",
+        "title": "Огненная лампа · S2 Mini 4.2 · сборщик",
         "platforms": [
           "windows"
         ],
@@ -345,11 +345,11 @@
           "windows"
         ],
         "order": 26.2,
-        "note": "Полный комплект для ESP32-S2 · не для ESP8266"
+        "note": "Полный портативный сборщик для ESP32-S2 · не OTA-прошивка"
       },
       {
         "id": "FireLamp-Android",
-        "title": "Огненная лампа · пульт Android",
+        "title": "Ева Гарланд · Android",
         "platforms": [
           "android"
         ],
@@ -357,8 +357,22 @@
           "android"
         ],
         "order": 26.3,
-        "note": "Пульт лампы · отдельное Android-приложение",
+        "note": "Стабильное приложение Android · управление лампой, гирлянда и калибровка",
         "tagPattern": "^android-v"
+      },
+      {
+        "id": "EvaGarland-17.6",
+        "tag": "s2mini-3.8.1-evagarland-17.6",
+        "title": "Ева Гарланд · прошивка 17.6",
+        "platforms": [
+          "other"
+        ],
+        "collections": [
+          "other"
+        ],
+        "order": 26.4,
+        "description": "Стабильная прошивка FireLamp 3.8.1 для Wemos S2 Mini: OTA, полный USB-образ, LittleFS и патч.",
+        "note": "Проверяйте плата/тип файла перед обновлением · не полный сборщик"
       }
     ],
     "title": "Огненная лампа · сборка ESP8266",
@@ -370,7 +384,37 @@
     "category": "Лампы и ESP8266 / ESP32",
     "order": 26,
     "note": "Обновление ESP8266 3.2.0 · нужен полный комплект инструментов · S2 Mini и Android — отдельно",
-    "releasePattern": "^v3\\.2\\.0-esp8266-"
+    "releasePattern": "^v3\\.2\\.0-esp8266-",
+    "previewCards": [
+      {
+        "id": "EvaGarland-17.8-preview",
+        "tag": "s2mini-3.8.1-evagarland-17.8",
+        "title": "Ева Гарланд · прошивка 17.8 (тест)",
+        "platforms": [
+          "other"
+        ],
+        "collections": [
+          "other"
+        ],
+        "order": 26.5,
+        "description": "Предварительный OTA-патч FireLamp 3.8.1 для Wemos S2 Mini.",
+        "note": "Тестовый релиз · OTA и исходный патч · не полный USB-образ"
+      },
+      {
+        "id": "EvaGarland-Android-TEST7",
+        "tag": "android-v1.2.26-test7",
+        "title": "Ева Гарланд · Android TEST7",
+        "platforms": [
+          "android"
+        ],
+        "collections": [
+          "android"
+        ],
+        "order": 26.6,
+        "description": "Предварительная отдельная тестовая сборка Android с переносом холста.",
+        "note": "TEST7 · отдельный пакет приложения · не обновление стабильной версии"
+      }
+    ]
   },
   "GitShelf": {
     "shelves": [
@@ -637,7 +681,17 @@
     "color": "purple",
     "order": 20.1,
     "description": "IPTV-плеер для Android TV и телефона: просмотр каналов из выбранных источников.",
-    "note": "Android · интерфейс телефона и телевизора"
+    "note": "Android · интерфейс телефона и телевизора",
+    "releaseTag": "v0.2.0",
+    "previewCards": [
+      {
+        "id": "Televa-TEST14",
+        "tag": "v0.2.1-preview-test14",
+        "title": "Телева · тестовая версия 14",
+        "order": 20.11,
+        "note": "Предварительная версия TEST14 · отдельный тестовый APK · не стабильный релиз"
+      }
+    ]
   },
   "na-rayone": {
     "title": "На районе · веб-доска",
@@ -666,7 +720,22 @@
     "icon": "document",
     "color": "purple",
     "order": 70,
-    "description": "Резервный список российских каналов для Телевы с обновлением через GitHub Actions.",
-    "note": "Вспомогательный проект · отдельного приложения нет"
+    "description": "Собственный список российских каналов проекта «Телева» с проверяемыми потоками и логотипами; резервный источник внутри приложения. Автоматическая сборка каждые 6 часов.",
+    "note": "M3U, логотипы и источники · форк исходного списка с собственными доработками"
+  },
+  "Televa-EPG": {
+    "title": "Телева · телепрограмма",
+    "platforms": [
+      "other"
+    ],
+    "shelves": [
+      "media"
+    ],
+    "category": "ТВ и IPTV",
+    "icon": "document",
+    "color": "purple",
+    "order": 20.12,
+    "description": "Единая телепрограмма XMLTV для IPTV: 8 проверенных архивов Full/Lite, квадратные и прямоугольные логотипы.",
+    "note": "Обновляется ежедневно в 09:15 МСК · постоянные ссылки и форматы в README"
   }
 }
