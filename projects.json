@@ -361,9 +361,9 @@
         "tagPattern": "^android-v"
       },
       {
-        "id": "EvaGarland-17.6",
-        "tag": "s2mini-3.8.1-evagarland-17.6",
-        "title": "Ева Гарланд · прошивка 17.6",
+        "id": "EvaGarland-17.8",
+        "tag": "s2mini-3.8.1-evagarland-17.8",
+        "title": "Ева Гарланд · прошивка 17.8",
         "platforms": [
           "other"
         ],
@@ -371,8 +371,8 @@
           "other"
         ],
         "order": 26.4,
-        "description": "Стабильная прошивка FireLamp 3.8.1 для Wemos S2 Mini: OTA, полный USB-образ, LittleFS и патч.",
-        "note": "Проверяйте плата/тип файла перед обновлением · не полный сборщик"
+        "description": "Стабильная прошивка FireLamp 3.8.1 для Wemos S2 Mini: OTA и исходный патч.",
+        "note": "Стабильный релиз · OTA и исходный патч · не полный USB-образ"
       }
     ],
     "title": "Огненная лампа · сборка ESP8266",
@@ -386,20 +386,6 @@
     "note": "Обновление ESP8266 3.2.0 · нужен полный комплект инструментов · S2 Mini и Android — отдельно",
     "releasePattern": "^v3\\.2\\.0-esp8266-",
     "previewCards": [
-      {
-        "id": "EvaGarland-17.8-preview",
-        "tag": "s2mini-3.8.1-evagarland-17.8",
-        "title": "Ева Гарланд · прошивка 17.8 (тест)",
-        "platforms": [
-          "other"
-        ],
-        "collections": [
-          "other"
-        ],
-        "order": 26.5,
-        "description": "Предварительный OTA-патч FireLamp 3.8.1 для Wemos S2 Mini.",
-        "note": "Тестовый релиз · OTA и исходный патч · не полный USB-образ"
-      },
       {
         "id": "EvaGarland-Android-TEST7",
         "tag": "android-v1.2.26-test7",
@@ -681,15 +667,15 @@
     "color": "purple",
     "order": 20.1,
     "description": "IPTV-плеер для Android TV и телефона: просмотр каналов из выбранных источников.",
-    "note": "Android · интерфейс телефона и телевизора",
-    "releaseTag": "v0.2.0",
+    "note": "Android · стабильная 0.2.1 · обновление поверх 0.2.0",
+    "releaseTag": "v0.2.1",
     "previewCards": [
       {
         "id": "Televa-Preview29",
         "tag": "v0.2.1-preview29",
         "title": "Телева — предварительная версия 29",
         "order": 20.11,
-        "note": "Предварительная версия 0.2.1, отдельная установка рядом со стабильной версией 0.2.0; новый пакет preview"
+        "note": "Предварительная версия 0.2.1, отдельная установка рядом со стабильной 0.2.1; пакет preview"
       }
     ]
   },
