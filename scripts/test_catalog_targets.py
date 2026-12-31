@@ -51,6 +51,17 @@ class TargetTests(unittest.TestCase):
         self.assertEqual(legacy['latest']['tag'],'v0.3.15')
         self.assertLess(current['order'],legacy['order'])
 
+    def test_translation_apps_share_notes_shelf_and_stable_apk(self):
+        for key in ('LapkiEva','EvaTranslator','EvaBag'):
+            card=self.cards[key]
+            self.assertIn('notes',card['shelves'])
+            self.assertIn('android',card['platforms'])
+            self.assertIsNotNone(card['latest'])
+            self.assertTrue(any(a['name'].endswith('.apk') for a in card['latest']['assets']))
+        self.assertEqual(self.cards['EvaTranslator']['title'],'Лапки: Переводчик')
+        self.assertLess(self.cards['LapkiEva']['order'],self.cards['EvaTranslator']['order'])
+        self.assertLess(self.cards['EvaTranslator']['order'],self.cards['EvaBag']['order'])
+
     def test_new_android_apps_have_russian_names_and_filters(self):
         for key,title in [('Navi','Нави'),('ShadowDesk','Стол Тени'),('Televa','Телева')]:
             self.assertEqual(self.cards[key]['title'],title)
